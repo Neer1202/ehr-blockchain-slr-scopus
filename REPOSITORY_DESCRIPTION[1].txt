@@ -1,0 +1,8 @@
+DESCRIPTION (About box):
+Data and code for a PRISMA 2020 systematic review of privacy-preserving sharing of electronic health records across hospitals on permissioned blockchains (Scopus, 2020-2026; 374 included studies): search strings, screening log, coding sheet and analysis scripts.
+
+TOPICS:
+systematic-review prisma-2020 blockchain hyperledger-fabric electronic-health-records privacy record-linkage scopus
+
+ZENODO DESCRIPTION:
+Search strings, screening log, coding sheet and analysis scripts for a PRISMA 2020 systematic review of privacy-preserving sharing of electronic health records across hospitals on permissioned blockchains. Scopus searches covered 2020-2026 and yielded 374 included studies. Screening and coding were done from titles and abstracts by one reviewer using keyword rules.

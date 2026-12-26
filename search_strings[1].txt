@@ -1,0 +1,12 @@
+Scopus Advanced search, field TITLE-ABS, combined with:
+PUBYEAR > 2019 AND PUBYEAR < 2027 AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)
+A1  hyperledger AND "health records"
+A2  hyperledger AND "medical records"
+A3  hyperledger AND "medical data"
+A4  permissioned AND blockchain AND "health data"
+A5  "permissioned blockchain" AND "health records"
+A6  "consortium blockchain" AND "medical data"
+A7  "consortium blockchain" AND "health records"
+B1  blockchain AND "record linkage"
+B2  blockchain AND "patient identity"
+Records exported: A1 261, A2 134, A3 145, A4 75, A5 115, A6 55, A7 44, B1 26, B2 82 (total 937).

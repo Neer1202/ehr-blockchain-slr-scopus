@@ -1,0 +1,692 @@
+doi,title,year,document_type,language,search_strings,decision,reason
+10.1002/9781394229512.ch7,Patient Data Privacy Using Blockchain,2023,Book chapter,English,A5,removed before screening,document type: Book chapter (IC4)
+10.1002/9781394287970.ch1,Exploring Blockchain Solutions in Healthcare Data Management and Patient Data Privacy,2024,Book chapter,English,A4,removed before screening,document type: Book chapter (IC4)
+10.1002/9781394287970.ch15,Blockchain: A New Frontier in Secure Patient Data Management,2024,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1002/9781394303564.ch16,Blockchain for Enhancing Security and Privacy in the Smart Healthcare,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1002/9781394386659.ch24,Blockchain for Secure and Equitable Health Data Management,2026,Book chapter,English,A4,removed before screening,document type: Book chapter (IC4)
+10.1002/cpe.6369,"Blockchain-based framework for secured storage, sharing, and querying of electronic healthcare records",2021,Article,English,"A1,A2,A5",included,manual
+10.1002/cpe.6752,A novel method to ensure the security of the shared medical data using smart contracts: Organ transplantation sample,2022,Article,English,A3,included,manual
+10.1002/cpe.70592,ABHealChain: Enhancing Privacy and Security in Healthcare Data Sharing Through Hyperledger Fabric and Attribute-Based Access Control,2026,Article,English,"A1,A3",included,manual
+10.1002/cpe.70829,A Novel Blockchain-Integrated Cryptographic Honey Encryption Method for Privacy and Security of Electronic Health Records,2026,Article,English,A1,included,manual
+10.1002/cpe.70963,An Improved Secure Blockchain-Based Remote Patient Monitoring System With Role-Based Access Control Using IPFS,2026,Article,English,B1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1002/cpe.8213,Enhancing healthcare security: Time-based authentication for privacy-preserving IoMT sensor monitoring framework leveraging blockchain technology,2024,Article,English,A6,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1002/dac.70420,A Post-Quantum Secure Proof-of-Trust Blockchain Framework for Scalable and Trusted EHR Communication Systems,2026,Article,English,A1,included,manual
+10.1002/ett.4507,A Blockchain-based Framework for Privacy Preservation of Electronic Health Records (EHRs),2022,Article,English,"A1,A5",included,manual
+10.1002/ett.4510,A fine-grained and secure health data sharing scheme based on blockchain,2022,Article,English,A7,included,manual
+10.1007/978-3-030-11289-9_10,BMAR – Blockchain for medication administration records,2019,Book chapter,English,A5,removed before screening,outside 2020-2026 (IC4)
+10.1007/978-3-030-23813-1_5,Clinicappchain: A low-cost blockchain hyperledger solution for healthcare,2020,Conference paper,English,A4,included,manual
+10.1007/978-3-030-31511-5_2,Audit-Based Access Control with a Distributed Ledger: Applications to Healthcare Organizations,2019,Conference paper,English,A1,removed before screening,outside 2020-2026 (IC4)
+10.1007/978-3-030-33506-9_74,Enhanced Decentralized Management of Patient-Driven Interoperability Based on Blockchain,2020,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-030-36987-3_25,HealthChain: A Secure Scalable Health Care Data Management System Using Blockchain,2020,Conference paper,English,A7,included,manual
+10.1007/978-3-030-61951-0_9,A Novel Blockchain Based Smart Contract System for eReferral in Healthcare: HealthChain,2020,Conference paper,English,"A1,A5",included,manual
+10.1007/978-3-030-63396-7_27,HapiFabric: A Teleconsultation Framework Based on Hyperledger Fabric,2020,Conference paper,English,A3,excluded at screening,manual: out of scope (IC1)
+10.1007/978-3-030-67550-9_4,Toward a Blockchain-Based Technology in Dealing with Emergencies in Patient-Centered Healthcare Systems,2021,Conference paper,English,"A1,A5",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/978-3-030-73603-3_24,Blockchain Transforming Cyber-Attacks: Healthcare Industry,2021,Conference paper,English,A2,included,rule
+10.1007/978-3-030-76216-2_7,PalCom Middleware-Based Blockchain Challenges on Healthcare System,2022,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-030-86162-9_32,Blockchain-Enabled Next Generation Access Control,2022,Conference paper,English,A5,included,manual
+10.1007/978-3-030-89508-2_133,EMRBchain: A Blockchain-Based Electronic Medical Record Sharing Platform,2022,Conference paper,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1007/978-3-030-96299-9_50,Immunity Passport Ledger: Digital Certificates Implemented on a Permissioned Blockchain,2022,Conference paper,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-030-96305-7_61,"Role of Blockchain in the Healthcare Sector: Challenges, Opportunities and Its Uses in Covid-19 Pandemic",2022,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/978-3-030-96527-3_2,EMRs with Blockchain: A Distributed Democratised Electronic Medical Record Sharing Platform,2022,Conference paper,English,"A2,A3",included,manual
+10.1007/978-3-030-96772-7_54,Patient-Chain: Patient-centered Healthcare System a Blockchain-based Technology in Dealing with Emergencies,2022,Conference paper,English,A1,included,manual
+10.1007/978-3-031-06764-8_12,A Blockchain-Assisted Key Generation Electric Health Records Sharing Scheme,2022,Conference paper,English,A7,included,manual
+10.1007/978-3-031-20309-1_57,Efficient Multi-party Privacy-Preserving Record Linkage Based on Blockchain,2022,Conference paper,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1007/978-3-031-23198-8_31,EMRShareChain: A Privacy-Preserving EMR Sharing System Model Based on the Consortium Blockchain,2022,Conference paper,English,A2,included,manual
+10.1007/978-3-031-25506-9_7,Security in Electronic Health Records System: Blockchain-Based Framework to Protect Data Integrity,2023,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-031-35751-0_6,Blockchain-Based Privacy-Preserving Electronics Healthcare Records in Healthcare 4.0 Using Proxy Re-Encryption,2024,Book chapter,English,"A1,A3,A5",removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-031-36886-8_32,Blockchain Solution for Electronic Health Records Using Hyperledger Fabric,2023,Conference paper,English,"A1,A5",included,manual
+10.1007/978-3-031-43009-1_28,Performance Analysis of Patient Centric EHR Through Hyperledger Fabric,2024,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-031-43135-7_15,Sharing Health Records in Senegal Using Blockchain,2023,Conference paper,English,A7,included,manual
+10.1007/978-3-031-47672-3_33,Blockchain-based Frameworks: Technical Overview and Possible Solutions for Healthcare Use,2024,Conference paper,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-031-55829-0_2,Blockchain-Based Access Control for Electronic Health Records,2024,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/978-3-031-61231-2_9,"EHRVault: A Secure, Patient-Centric, Privacy-Preserving and Blockchain-Based Platform for EHR Management",2024,Conference paper,English,"A1,A5",included,manual
+10.1007/978-3-031-65522-7_42,Developing a Decentralized Blockchain Framework with Hyperledger and NFTs for Secure and Transparent Patient Health Records,2024,Conference paper,English,A1,included,rule
+10.1007/978-3-031-71773-4_13,Unified Medical Data Management on the Cloud: Leveraging Blockchain for Multi-source Integration,2024,Conference paper,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1007/978-3-031-75157-8_3,Ensuring Integrity in Blockchain-Based Health Information Exchange through Collaborative Data Safeguards,2025,Conference paper,English,A5,included,manual
+10.1007/978-3-031-76459-2_32,Leveraging Self-sovereign Identity for e-Health Applications,2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-031-77617-5_26,Usability Approach of Distributed Database in Health Care System,2025,Conference paper,English,A5,included,rule
+10.1007/978-3-031-80778-7_27,Predictive Analysis of Blockchain Technology for Securing Electronic Health Records,2025,Conference paper,English,"A1,A2,B2",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-031-82377-0_3,Blockchain-Based Multi-tier IoT-EHRs System: A Security Analysis,2025,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/978-3-031-83783-8_5,"Decentralized Authentication and Data Security Scheme for IoMT Devices and Patients Using Blockchain, PUF and IPFS",2025,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/978-3-031-90893-4_13,Internet of Disease (IOD): A Web Block Chain Framework for Genetic Disease Tracking Using Family Chain,2026,Conference paper,English,A4,included,rule
+10.1007/978-3-031-98036-7_22,Securing Medical Images in Cognitive IoT Networks with SCSOA-Based SIMON Encryption on Hyperledger Blockchain,2026,Book chapter,English,"A1,A3",removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-032-13626-8_9,The Use of Blockchain Technology as a Security Layer in a Management System for Neglected Diseases,2026,Conference paper,English,"A1,A3",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-032-18860-1_11,Securing Medical IoT Data with Hyperledger Fabric: A Private Data Collections Approach,2026,Conference paper,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1007/978-3-032-19984-3_3,"Blockchain for Medical Data Security with Wearable Technology: A Review of Techniques, Trends, and Future Directions",2026,Book chapter,English,"A2,A3",removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-032-20735-7_17,EHR Chain-Blockchain Based Privacy Preserving Data Sharing Model for Electronic Health Records (EHR) Using Hyperledger Fabric,2026,Book chapter,English,"A1,A2",removed before screening,document type: Book chapter (IC4)
+10.1007/978-3-032-22088-2_15,Implementation of a Blockchain-Based Federated Learning System for Healthcare,2026,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-032-24402-4_11,ZKP-Enabled Consortium Blockchain for Secure and Auditable Health Data Sharing,2026,Conference paper,English,"A4,A7",included,manual
+10.1007/978-3-032-25617-1_19,Secure-HashChain IoMT: A Blockchain and Secret-Sharing Framework for Privacy-Preserving Remote Patient Monitoring,2026,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-3-032-25952-3_37,EHRs Granularity Access Control Model Using Hyperledger Fabric,2026,Conference paper,English,A1,included,manual
+10.1007/978-3-032-32476-4_53,Privacy-Aware Consortium Blockchain Architecture for Protecting IoMT Healthcare Data,2027,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1007/978-3-032-34564-6_37,Enhancing Security and Real-Time Analysis in Remote Patient Monitoring Devices Using Blockchain and Machine Learning Models,2027,Conference paper,English,A2,removed before screening,outside 2020-2026 (IC4)
+10.1007/978-981-13-8715-9_33,Enhanced Data Sharing with Blockchain in Healthcare,2020,Conference paper,English,A4,included,manual
+10.1007/978-981-15-0146-3_62,Design of AYUSH: A blockchain-based health record management system,2020,Book chapter,English,A4,removed before screening,document type: Book chapter (IC4)
+10.1007/978-981-15-2767-8_32,Blockchain-based access control schemes for medical image analysis system,2020,Conference paper,English,A6,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/978-981-15-3284-9_73,Blockchain-Based Information Security of Electronic Medical Records (EMR) in a Healthcare Communication System,2020,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-981-15-5546-6_12,Reliable and Privacy Preserving Blockchain Based Medical Data Sharing Digital Ledger,2021,Conference paper,English,"A2,A3",included,manual
+10.1007/978-981-15-7345-3_39,Decentralized privacy-preserving framework for health care record-keeping over hyperledger fabric,2021,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/978-981-15-8101-4_33,Electronic health record data sharing cryptographic algorithm based on blockchain,2020,Conference paper,English,A7,included,manual
+10.1007/978-981-16-6605-6_5,A Comparative Analysis Between Hyperledger Fabric and Ethereum in Medical Sector: A Systematic Review,2022,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-981-16-7657-4_37,Design and Development of Blockchain-Based Security and Privacy-Preserving System,2022,Conference paper,English,A3,included,manual
+10.1007/978-981-16-7993-3_13,Exploiting the Medical Data Storage Implementation and Privacy Protection with Consortium Blockchain and IPFS,2021,Conference paper,English,A6,included,manual
+10.1007/978-981-19-5191-6_29,"A Secure Electronic Health Record Storage System Based on Hyperledger Fabric, IPFS, and Secret Sharing Scheme",2023,Conference paper,English,"A1,A3,A4,A5",included,rule
+10.1007/978-981-19-7982-8_12,Healthcare Framework for Privacy-Preserving Based on Hyperledger Fabric,2023,Conference paper,English,"A1,A2,A5",included,manual
+10.1007/978-981-19-8032-9_14,HealthBlock: A Secured Healthcare System Using Blockchain,2023,Conference paper,English,A2,included,manual
+10.1007/978-981-19-8877-6_1,A Proxy Re-encryption Scheme of Medical Data Sharing Based on Consortium Blockchain,2022,Conference paper,English,A6,included,manual
+10.1007/978-981-96-0570-5_25,A Scalable Approach for Improving IoT Healthcare Systems with Privacy and Permissioned Blockchain,2025,Conference paper,English,"A1,A5",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/978-981-96-1587-2_18,Privacy-Driven Health Information Exchange: A Hybrid Encryption Technique for Permissioned Blockchain-Based E-Health Systems,2025,Conference paper,English,"A4,A5",included,manual
+10.1007/978-981-96-2179-8_24,Self-serviced Medical Community with Blockchain and Explainable Artificial Intelligence for Ocular Disease,2025,Conference paper,English,"A1,A2",included,manual
+10.1007/978-981-96-3355-5_33,Redactable Blockchain-Based EHR Enhancement Utilizing Extended Chameleon Hashing and Additional Trapdoor Functionality,2025,Conference paper,English,A5,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/978-981-96-4679-1_38,Digital Patient Records Management System Using Blockchain,2025,Conference paper,English,A5,included,manual
+10.1007/978-981-96-6351-4_18,A Blockchain-Based Reversible Medical Image Watermarking Scheme Using IWT,2026,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/978-981-97-0088-2_8,Integration of Blockchain and the Internet of Things in Healthcare Sector,2024,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1007/978-981-97-0942-7_8,A Blockchain-Based Personal Health Record Sharing Scheme with Security and Privacy Preservation,2024,Conference paper,English,A1,included,manual
+10.1007/978-981-97-1682-1_22,SafeMeds: Electronic Health Records Using Blockchain,2024,Conference paper,English,"A1,A2,A5",included,manual
+10.1007/978-981-97-4268-4_6,MedBlock: Privacy-Preserving Framework for Next-Generation Electronic Health Records,2024,Book chapter,English,"A1,A3,A5",removed before screening,document type: Book chapter (IC4)
+10.1007/978-981-97-6465-5_23,Electronic Patient Records Management Using Federated Blockchain,2025,Conference paper,English,A3,included,manual
+10.1007/978-981-97-9262-7_59,Enhancing E-Healthcare: Balancing Benefits and Challenges in Securing Patient Data,2025,Conference paper,English,A1,included,manual
+10.1007/978-981-99-3243-6_40,A Secure and Effective Solution for Electronic Health Records with Hyperledger Fabric Blockchain,2023,Conference paper,English,"A1,A2,A5",included,manual
+10.1007/978-981-99-8349-0_12,A New Paradigm in Blockchain-Based Financial Aid Distribution,2024,Conference paper,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/9783030343323-12,Blockchain-Driven Solutions for IoT Data Security in Healthcare,2025,Book chapter,English,A3,removed before screening,document type: Book chapter (IC4)
+10.1007/s00500-023-08893-4,Smart embedded health monitoring system and secure electronic health record (EHR) transactions using blockchain technology,2023,Retracted,English,A1,removed before screening,document type: Retracted (IC4)
+10.1007/s00607-025-01523-x,Secure and scalable IoT healthcare with a permissioned blockchain and encryption techniques,2025,Article,English,"A1,A5",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s10586-022-03652-w,MediBlocks: secure exchanging of electronic health records (EHRs) using trust-based blockchain network with privacy concerns,2023,Article,English,"A1,A2,A4,A5",included,manual
+10.1007/s10586-024-04286-w,A hyperledger fabric-based EMR sharing mechanisms with proxy re-encryption and IPFS,2024,Article,English,"A2,A3",included,manual
+10.1007/s10586-024-04839-z,Empowering healthcare with BIEH - blockchain inter-operable electronic health record scheme,2025,Article,English,B1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/s10586-024-04928-z,PriCollabAnalysis: privacy-preserving healthcare collaborative analysis on blockchain using homomorphic encryption and secure multiparty computation,2025,Article,English,"A1,A5",included,manual
+10.1007/s10586-025-05214-2,Blockchain-based node authentication algorithm for securing electronic health record data transmission,2025,Article,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s10586-025-05602-8,Blockchain-enabled secure data transmission for personalized e-healthcare and digital twin well-being,2025,Article,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s10586-025-05669-3,"Decentralized security in blockchain-based digital health systems: self-sovereign identity, access control, and auditing with smart contracts",2025,Article,English,A3,included,manual
+10.1007/s10791-026-10392-7,A consent-based medical data sharing and edge offloading scheme based on blockchain and deep reinforcement learning,2026,Article,English,"A1,A3",included,manual
+10.1007/s10916-018-0995-5,Towards Secure and Privacy-Preserving Data Sharing in e-Health Systems via Consortium Blockchain,2018,Article,English,"A7,B2",removed before screening,outside 2020-2026 (IC4)
+10.1007/s10916-018-1144-x,Medical Data Management on Blockchain with Privacy,2019,Article,English,A3,removed before screening,outside 2020-2026 (IC4)
+10.1007/s10916-024-02120-9,Electronic Health Records Sharing Based on Consortium Blockchain,2024,Article,English,"A6,A7",included,manual
+10.1007/s11042-024-18181-4,Enabling secure health information sharing among healthcare organizations by public blockchain,2024,Article,English,B2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s11042-024-18827-3,A blockchain-based privacy-preserving and access-control framework for electronic health records management,2024,Article,English,A1,included,manual
+10.1007/s11042-024-19232-6,Blockchain-enabled IoT access control model for sharing electronic healthcare data,2025,Article,English,"A1,A3",included,manual
+10.1007/s11042-024-19772-x,Electronic health records protection strategy by using blockchain approach,2024,Article,English,A5,included,manual
+10.1007/s11042-024-20541-z,A systematic review of privacy-preserving blockchain applications in healthcare,2025,Article,English,B2,excluded at screening,review/survey (IC1)
+10.1007/s11227-020-03570-x,Towards design and implementation of security and privacy framework for Internet of Medical Things (IoMT) by leveraging blockchain and IPFS technology,2021,Article,English,A6,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s11227-023-05272-6,Blockchain-enabled secure and efficient data sharing scheme for trust management in healthcare smartphone network,2023,Article,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s11227-026-08692-2,A graph transformer and blockchain synergy approach for healthcare privacy,2026,Article,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s11845-024-03728-z,The Telehealth chain: a framework for secure and transparent telemedicine transactions on the blockchain,2024,Retracted,English,A3,removed before screening,document type: Retracted (IC4)
+10.1007/s12083-023-01571-0,An alliance chain-based incentive mechanism for PSG data sharing,2024,Article,English,A3,included,rule
+10.1007/s12083-024-01775-y,Secure electronic medical records sharing scheme based on blockchain by using proxy re-encryption,2024,Article,English,A2,included,manual
+10.1007/s12083-025-01954-5,Secure and interoperable EHR management via hyperledger fabric: The Mrblock framework,2025,Article,English,A1,included,manual
+10.1007/s12083-025-01984-z,TreatChain: A patient-centric treatment cycle blockchain using proof-of-upload consensus,2025,Article,English,A6,included,manual
+10.1007/s12083-025-02061-1,CuraFrame: a patient-centric secure and privacy preserving medical framework with zero-leak using blockchain,2025,Article,English,A5,included,manual
+10.1007/s12083-025-02132-3,Exploring the potential of blockchain technology in modern healthcare systems,2025,Review,English,A1,removed before screening,document type: Review (IC4)
+10.1007/s12083-025-02147-w,StegoSec-EHR: A blockchain-enabled IoTFramework for secure HER sharing via steganography in genetic disease diagnosis,2025,Article,English,A1,included,manual
+10.1007/s12083-026-02205-x,Decentralized harmony: innovating healthcare data sharing through cross-chain synchronization with fabric Ethereum and IPFS,2026,Article,English,A1,included,manual
+10.1007/s12652-025-05017-8,HFDT: hyperledger fabric and decision tree-based framework for EHR management system,2026,Article,English,A1,excluded at screening,manual: out of scope (IC1)
+10.1007/s12652-026-05115-1,A comprehensive survey of secure medical data sharing based on Blockchain,2026,Article,English,A3,excluded at screening,review/survey (IC1)
+10.1007/s13198-022-01791-2,Flexible access control mechanism for cloud stored EHR using consortium blockchain,2024,Article,English,A7,included,manual
+10.1007/s13721-022-00363-5,Blockchain-based transfer learning for health screening with digital anthropometry from body images,2022,Article,English,A6,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s40747-021-00549-w,Hyperledger blockchain enabled secure medical record management with deep learning-based diagnosis model,2022,Article,English,"A1,A2,A3",included,manual
+10.1007/s40998-025-00994-0,A Decentralized Solution for Smarter and Safer Healthcare Systems with FabricMedChain,2026,Article,English,"A1,A3",included,manual
+10.1007/s40998-026-01292-z,Blockchain-Assisted Access Control and Elliptic Curve Cryptography-Based Secure Storage Architecture for Electronic Health Record Protection,2026,Article,English,A5,included,manual
+10.1007/s41870-024-02181-6,An IoMT data security framework with Hyperledger Fabric for smart cities,2024,Article,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s42452-023-05502-9,Management of medical record data with multi-level security on Amazon Web Services,2023,Article,English,"A2,A3",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/s42979-023-02288-w,Effective Tools and Technologies for IoT and Blockchain-Based Remote Patient Monitoring: A Comparative Analysis,2023,Article,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s42979-025-03918-1,Secure Electronic Health Records Distribution in a Blockchain Enabled H-IoT System,2025,Article,English,"A1,A5",included,manual
+10.1007/s42979-025-04096-w,"From Blueprint to Impact: Deploying EHRVault for Secure, Patient-Centered and Privacy-Preserving Electronic Health Record Management",2025,Article,English,"A1,A4,A5",included,manual
+10.1007/s42979-025-04360-z,"Blockchain-Enabled Healthcare: Critical Analysis of Applications, Limitations, and Technical Solutions",2025,Review,English,"A4,A5",removed before screening,document type: Review (IC4)
+10.1007/s42979-026-05406-6,Confidential and Auditable Aggregate Analytics on Encrypted Health Records: An On-Chain Additive Homomorphic Framework over Hyperledger Fabric,2026,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1007/s43538-023-00178-6,Patients electronic heath records safeguarding mechanism based on data hiding and blockchain,2023,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1007/s44163-025-00564-7,"Interoperable blockchain network for healthcare data using Fabric, Ethereum and IPFS",2025,Article,English,A1,included,manual
+10.1007/s44163-026-01649-7,A secure AI-based framework for privacy-preserving electronic health records using blockchain and decentralized storage,2026,Article,English,A5,included,rule
+10.1007/s44196-026-01472-z,SeaQuanBlock: A Seagull Optimization Based Post-quantum Blockchain Framework for Secure Healthcare Data Management,2026,Article,English,"A1,A2,A3,A6,A7",included,manual
+10.1007/s44227-023-00011-y,Cloud-Based Digital Twins’ Storage in Emergency Healthcare,2023,Article,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1007/s44443-026-01096-5,H–trace: a fine–grained access control and traceability framework for medical data sharing based on administrative hierarchies,2026,Article,English,A6,included,manual
+10.1016/B978-0-323-99878-9.00002-9,Blockchain: Opportunities in the healthcare sector and its uses in COVID-19,2022,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1016/B978-0-443-24028-7.00011-8,Decentralizing healthcare through parallel blockchain architecture: transmitting internet of medical things data through smart contracts in telecare medical information systems,2024,Book chapter,English,"A2,A3",removed before screening,document type: Book chapter (IC4)
+10.1016/B978-0-443-30192-6.00019-7,Unlocking the data universe: Achieving patient-centric information exchange with blockchain,2026,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1016/B978-0-443-34226-4.00010-1,Advancing electronic medical data protection through blockchain innovation,2025,Book chapter,English,A5,removed before screening,document type: Book chapter (IC4)
+10.1016/B978-0-443-34226-4.00023-X,Green blockchain privacy—evidence from patients' identities management in healthcare,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1016/B978-0-443-36370-2.00019-0,Blockchain for security and privacy in the smart healthcare,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1016/j.array.2025.100590,Zero-knowledge proofs for anonymous authentication of patients on public and private blockchains,2025,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1016/j.asoc.2025.113040,Secured human-centric sustainable healthcare in industry 5.0 through artificial neural synchronization-guided blockchain and vertical federated learning,2025,Article,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.bcra.2021.100012,The case of HyperLedger Fabric as a blockchain solution for healthcare applications,2021,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1016/j.bcra.2024.100248,Supporting secure and efficient collaborative health information exchange: A hybrid blockchain and ontology based approach,2025,Article,English,A5,included,manual
+10.1016/j.bcra.2025.100332,Research on high-throughput blockchain-based solutions for large-scale medical data sharing,2026,Article,English,"A6,B2",included,manual
+10.1016/j.bcra.2025.100349,Blockchain-based authentication and key agreement scheme for securing IoMT device network,2026,Article,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.bspc.2024.107194,Linear block cipher and category based random opposition learning for secured electronic health record sharing,2025,Article,English,A1,included,manual
+10.1016/j.cie.2023.109521,MedRSS: A blockchain-based scheme for secure storage and sharing of medical records,2023,Article,English,"A2,A3",included,manual
+10.1016/j.comcom.2022.08.007,A novel insurance claim blockchain scheme based on zero-knowledge proof technology,2022,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1016/j.comnet.2021.108500,HealthBlock: A secure blockchain-based healthcare data management system,2021,Article,English,A1,included,manual
+10.1016/j.compbiomed.2024.108646,Privacy-preserving blockchain-based federated learning for brain tumor segmentation,2024,Article,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.csbj.2018.06.003,Blockchain Technology for Healthcare: Facilitating the Transition to Patient-Driven Interoperability,2018,Review,English,B2,removed before screening,outside 2020-2026 (IC4)
+10.1016/j.csbj.2024.11.036,Self-sovereign management scheme of personal health record with personal data store and decentralized identifier,2025,Article,English,A1,included,rule
+10.1016/j.dajour.2024.100411,An advanced blockchain-based hyperledger fabric solution for tracing fraudulent claims in the healthcare industry,2024,Article,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.eswa.2024.124689,A smart and secured blockchain for children's health monitoring using hybrid encryption and adaptive machine learning techniques,2024,Article,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.future.2021.05.023,A blockchain-based preserving and sharing system for medical data privacy,2021,Article,English,"A1,A3,A5",included,manual
+10.1016/j.future.2022.04.017,A blockchain-based protocol for tracking user access to shared medical imaging,2022,Article,English,A3,included,manual
+10.1016/j.future.2024.07.039,IoT-driven blockchain to manage the healthcare supply chain and protect medical records,2024,Article,English,"A2,A3",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.hcc.2023.100133,Research on medical data storage and sharing model based on blockchain,2023,Article,English,B2,included,manual
+10.1016/j.heliyon.2023.e18061,A blockchain-enabled sharing platform for personal health records,2023,Article,English,A1,included,manual
+10.1016/j.hlpt.2026.101261,"A Blockchain-based evidence layer for MyHealth@EU: ReEIF-aligned, GDPR-compliant audit trail architecture for transparent and interoperable eHealth data exchange",2026,Article,English,A4,included,manual
+10.1016/j.ijmedinf.2019.104040,Blockchain in healthcare and health sciences—A scoping review,2020,Review,English,A1,removed before screening,document type: Review (IC4)
+10.1016/j.ijmedinf.2020.104197,Decentralised provenance for healthcare data,2020,Article,English,A3,included,manual
+10.1016/j.ijmedinf.2024.105415,Healthcare 5.0: A secure and distributed network for system informatics in medical surgery,2024,Article,English,"A1,A2,A3",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.ijmedinf.2026.106574,BLOCKFEDMED: A blockchain-federated learning framework for privacy-preserving mortality prediction across heterogeneous intensive care units,2026,Article,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.imu.2026.101773,HOBNET: A bandwidth-efficient multilayer protocol stack for healthcare blockchain networks,2026,Article,English,"A1,A3",excluded at screening,manual: out of scope (IC1)
+10.1016/j.is.2021.101826,Blockchain-based Privacy-Preserving Record Linkage: enhancing data privacy in an untrusted environment,2021,Article,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1016/j.is.2021.101930,A critique and attack on “Blockchain-based privacy-preserving record linkage”,2022,Article,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1016/j.is.2021.101935,Explanation and answers to critiques on: Blockchain-based Privacy-Preserving Record Linkage,2022,Article,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1016/j.jii.2024.100702,EBH-IoT: Energy-efficient secured data collection and distribution of electronics health record for cloud assisted blockchain enabled IoT based healthcare system,2024,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1016/j.jisa.2019.102407,Blockchain-based electronic healthcare record system for healthcare 4.0 applications,2020,Article,English,"A1,A2",included,manual
+10.1016/j.jisa.2020.102590,A secure blockchain-based e-health records storage and sharing scheme,2020,Article,English,A7,included,manual
+10.1016/j.jisa.2020.102673,Blockchain and quantum blind signature-based hybrid scheme for healthcare 5.0 applications,2021,Article,English,A1,included,rule
+10.1016/j.jisa.2022.103117,Medical blockchain: Data sharing and privacy preserving of EHR based on smart contract,2022,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1016/j.jisa.2023.103626,Blockchain-based public key encryption with keyword search for medical data sharing in cloud environment,2023,Article,English,A6,included,manual
+10.1016/j.jksuci.2021.05.002,Secure decentralized electronic health records sharing system based on blockchains,2022,Article,English,"A1,A5",included,manual
+10.1016/j.jnca.2021.102975,MedHypChain: A patient-centered interoperability hyperledger-based medical healthcare system: Regulation in COVID-19 pandemic,2021,Article,English,A3,included,manual
+10.1016/j.jpdc.2020.03.004,GuardHealth: Blockchain empowered secure data management and Graph Convolutional Network enabled anomaly detection in smart healthcare,2020,Article,English,A6,included,rule
+10.1016/j.matpr.2021.07.105,"A systematic review of enabling blockchain in healthcare system: Analysis, current status, challenges and future direction",2023,Article,English,A1,excluded at screening,review/survey (IC1)
+10.1016/j.mex.2024.103002,A secure interoperable method for electronic health records exchange on cross platform blockchain network,2024,Article,English,A1,included,manual
+10.1016/j.prime.2023.100204,An efficient chain code for access control in hyper ledger fabric healthcare system,2023,Article,English,A1,included,manual
+10.1016/j.procs.2020.06.093,Secure Electronic Medical Records Storage and Sharing Using Blockchain Technology,2020,Conference paper,English,A2,included,manual
+10.1016/j.procs.2022.04.045,Towards cross-chain access control model for medical data sharing,2022,Conference paper,English,A6,included,manual
+10.1016/j.procs.2022.10.144,Permissioned Blockchain Approach using Open Data in Healthcare,2022,Conference paper,English,A5,included,rule
+10.1016/j.procs.2023.01.433,A novel blockchain-based architectural modal for healthcare data,2023,Conference paper,English,A1,included,rule
+10.1016/j.procs.2024.12.023,A Novel Privacy Protection Technique of Electronic Health Records using Decentralized Federated Learning with Consortium Blockchain,2025,Conference paper,English,A7,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1016/j.procs.2026.03.101,"Next-Generation Multimodal Data Governance in Healthcare: Integrating Blockchain, Quality Assurance, and Semantic Intelligence",2026,Conference paper,English,A5,included,rule
+10.1016/j.ssmhs.2026.100187,Innovating mental healthcare with blockchain technology: Expert perspectives from Tanzania,2026,Article,English,B2,excluded at screening,review/survey (IC1)
+10.1016/j.susoc.2023.11.003,Applying blockchain technology for vaccination in the context of COVID-19 pandemic: a systematic review and meta-analysis,2023,Review,English,"A2,A3",removed before screening,document type: Review (IC4)
+10.1016/j.sysarc.2023.103033,Flexible and secure access control for EHR sharing based on blockchain,2024,Article,English,"A6,A7",included,manual
+10.1016/j.sysarc.2024.103143,Untraceable blockchain-assisted authentication and key exchange in medical consortiums,2024,Article,English,A2,included,manual
+10.1016/j.sysarc.2025.103619,Blockchain-assisted provably secure identity-based public key encryption with keyword search scheme for medical data sharing,2026,Article,English,A6,included,manual
+10.1016/j.technovation.2022.102480,Blockchain's coming to hospital to digitalize healthcare services: Designing a distributed electronic health record ecosystem,2023,Article,English,A5,included,manual
+10.1016/S2589-7500(21)00210-7,Blockchain applications in health care for COVID-19 and beyond: a systematic review,2021,Review,English,A2,removed before screening,document type: Review (IC4)
+10.1038/s41431-022-01273-w,Balancing the safeguarding of privacy and data sharing: perceptions of genomic professionals on patient genomic data ownership in Australia,2024,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1038/s41598-025-00757-1,ACHealthChain blockchain framework for access control and privacy preservation in healthcare,2025,Article,English,A4,included,manual
+10.1038/s41598-025-28100-8,Convergence of blockchain and IoT for managing decentralized medical records,2025,Article,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1038/s41598-026-36787-6,A hybrid blockchain migration framework for converting traditional databases into blockchain-based EMR systems,2026,Article,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1049/blc2.12057,Non-fungible token-based health record marketplace,2024,Article,English,A5,included,rule
+10.1049/blc2.70037,Decentralized Privacy Preserving Data Sharing Model for Electronic Health Records (EHR) Using Blockchain Technology,2026,Article,English,A4,included,rule
+10.1049/blc2.70060,PTW-EAS: A Privacy-Preserving Trust-Weighted Emergency Aware Consensus Protocol With Adaptive Sharding and Zero Knowledge Proof Authentication for Permissioned Healthcare Blockchains,2026,Article,English,A5,included,rule
+10.1049/PBHE063E_ch16,Unlock potential of artificial intelligence and blockchain integration for preserving privacy and medical data: high-fidelity data sharing and healthcare analytics lensing legal aspects,2024,Book chapter,English,A4,removed before screening,document type: Book chapter (IC4)
+10.1049/PBHE065E_ch3,Blockchain-enabled patient identity management,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1055/s-0041-1727193,Efficient Clinical Data Sharing Framework Based on Blockchain Technology,2021,Article,English,A5,included,manual
+10.1080/03772063.2025.2451060,Blockchain-Based Electronic Health Record System,2025,Article,English,"A1,A2,A4,A5",included,manual
+10.1080/08874417.2024.2428645,A Blockchain Based Framework for Electronic Health Records Access Control,2024,Article,English,"A1,A2",included,manual
+10.1080/10255842.2023.2262664,A decentralized public-permissioned blockchain framework for enhanced security of health records in fog computing,2024,Article,English,A5,included,rule
+10.1080/15376494.2026.2615815,Blockchain aided wearable piezoelectric technology for cardiac measurements using deep learning model,2026,Article,English,B2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1080/17517575.2021.1922757,A distributed dynamic authorisation method for Internet+ medical & healthcare data access based on consortium blockchain,2022,Article,English,A6,included,rule
+10.1080/23311916.2022.2035134,A Blockchain Based Decentralized Identifiers for Entity Authentication in Electronic Health Records,2022,Article,English,A1,included,manual
+10.1088/1742-6596/2115/1/012034,Hyperledger blockchain based secure storage of electronic health record system in edge nodes,2021,Conference paper,English,A1,included,manual
+10.1088/2631-8695/aebcc4,ConsentMD: a single-VM Hyperledger Fabric consent architecture for telemedicine,2026,Article,English,A1,included,manual
+10.1093/comjnl/bxac155,A System For Storing Anonymous Patient Healthcare Data Using Blockchain And Its Applications,2024,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1093/comjnl/bxaf045,Towards secure healthcare: SA-GBO-ODBN model utilizing Blockchain and deep learning for data handling and diagnosis,2025,Article,English,"A1,A3",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1093/jamiaopen/ooaa073,Designing and testing a blockchain application for patient identity management in healthcare,2021,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1093/jamiaopen/ooag111,"Development of the authentication and authorization processes for the iAgree portal, a platform for patient-controlled data sharing across health systems",2026,Article,English,B1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/(ISCTrkiye)72907.2026.11779296,Post-Quantum Cryptography Empowered Blockchain Architecture for Cloud-Based Healthcare Data Sharing,2026,Conference paper,English,"A1,A3",included,manual
+10.1109/3SCEA68071.2026.11602870,Blockchain-Enabled Centralized Key Management System for Internet of Health Things Networks,2026,Conference paper,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ACCESS.2019.2904300,An Efficient Authentication Scheme for Blockchain-Based Electronic Health Records,2019,Article,English,A7,removed before screening,outside 2020-2026 (IC4)
+10.1109/ACCESS.2019.2917976,EACMS: Emergency Access Control Management System for Personal Health Record Based on Blockchain,2019,Article,English,"A1,A5",removed before screening,outside 2020-2026 (IC4)
+10.1109/ACCESS.2019.2943153,Cloud-Assisted EHR Sharing with Security and Privacy Preservation via Consortium Blockchain,2019,Article,English,A7,removed before screening,outside 2020-2026 (IC4)
+10.1109/ACCESS.2019.2947313,MBPA: A medibchain-based privacy-preserving mutual authentication in TMIS for mobile medical cloud architecture,2019,Article,English,B2,removed before screening,outside 2020-2026 (IC4)
+10.1109/ACCESS.2019.2959044,Electronic Health Record Sharing Scheme with Searchable Attribute-Based Encryption on Blockchain,2020,Article,English,B2,included,manual
+10.1109/ACCESS.2020.2994090,A Survey on Blockchain-Based Self-Sovereign Patient Identity in Healthcare,2020,Article,English,B2,excluded at screening,review/survey (IC1)
+10.1109/ACCESS.2021.3049325,A Novel Blockchain-Based Integrity and Reliable Veterinary Clinic Information Management System Using Predictive Analytics for Provisioning of Quality Health Services,2021,Article,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ACCESS.2021.3112608,Application of Hyperledger in the Hospital Information Systems: A Survey,2021,Review,English,A2,removed before screening,document type: Review (IC4)
+10.1109/ACCESS.2022.3186682,Electronic Health Records Sharing Model Based on Blockchain With Checkable State PBFT Consensus Algorithm,2022,Article,English,A7,included,manual
+10.1109/ACCESS.2022.3193238,DDMIA: Distributed Dynamic Mutual Identity Authentication for Referrals in Blockchain-Based Health Care Networks,2022,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/ACCESS.2022.3203193,A System for the Promotion of Traceability and Ownership of Health Data Using Blockchain,2022,Article,English,A1,included,manual
+10.1109/ACCESS.2022.3206046,Leveraging Patient Information Sharing Using Blockchain-Based Distributed Networks,2022,Article,English,A3,included,manual
+10.1109/ACCESS.2023.3279724,Distributed Ledger Technology Based Integrated Healthcare Solution for Bangladesh,2023,Article,English,A1,included,manual
+10.1109/ACCESS.2024.3436075,Secure Sharing Architecture of Personal Healthcare Data Using Private Permissioned Blockchain for Telemedicine,2024,Article,English,"A1,A5",included,manual
+10.1109/ACCESS.2025.3555289,IoMT and Blockchain Synergy: A Novel Approach to Health Data Validation and Storage,2025,Article,English,"A3,A4",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/ACCESS.2026.3661642,"Enabling Cross-Institution Health Data Sharing in Norway: EUDI Wallets, On-Chain Consent, and openEHR↔FHIR Translation",2026,Article,English,"A1,A4,B2",included,manual
+10.1109/AECE62803.2024.10911610,Enhancing Realtime Data Integrity in Healthcare Systems using Blockchain and Optimized Data Encryption,2024,Conference paper,English,A4,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/AECE67531.2025.11386642,"Blockchain Architecture for Secure Healthcare Data Storage with Privacy, Scalability, Interoperability, and Accessibility Features",2025,Conference paper,English,A1,included,manual
+10.1109/AIBThings66987.2025.11296245,"PUFchain: Secure IoHT Authentication via PUFs, ZKPs, and Blockchain",2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/AIBThings71029.2026.11771485,AI and Private Blockchain-based Secure Message Exchange Framework for Medical Internet of Things,2026,Conference paper,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/AIDML70736.2026.11749057,"A Hybrid Blockchain-Enabled Patient-Centric Healthcare Framework Integrating Advanced Cryptographic Techniques for Secure, Scalable, and Privacy-Preserving Data Sharing",2026,Conference paper,English,A1,included,manual
+10.1109/AIIoT54504.2022.9817198,Using Amazon Managed Blockchain for ePHI An Analysis of Hyperledger Fabric and Ethereum,2022,Conference paper,English,A3,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/AISP61711.2024.10870723,Medical Data Security Using Blockchain,2024,Conference paper,English,A3,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ASIANCON51346.2021.9544892,Study on Blockchain-Based Healthcare Insurance Claim System,2021,Conference paper,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ASIANCON66527.2025.11281046,Blockchain-Assisted Secure Fine-Grained Searchable Encryption for Cloud-Based Healthcare Cyber-Physical Systems,2025,Conference paper,English,"A2,A3",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ASSIC70037.2026.11716878,MediVault: An Intelligent Personal Health Record Management System with AI-Based Classification and Blockchain-Secured Data Governance,2026,Conference paper,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/BCCA58897.2023.10338908,"DocCert: Nostrification, Document Verification and Authenticity Blockchain Solution",2023,Conference paper,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/BCCA66705.2025.11229552,"Blockchain-Based EHR, EMR, and EDR Systems: A Review of Literature and Market Analysis",2025,Conference paper,English,"A1,A2",excluded at screening,review/survey (IC1)
+10.1109/BCCA66705.2025.11229798,Post-Quantum Secure Health Insurance Scheme based on Hyperledger Fabric,2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/BECITHCON69222.2025.11504283,A Bio-inspired Reputation Based Consensus Mechanism for Secure and Scalable Permissioned Blockchain in Electronic Health Record Systems,2025,Conference paper,English,"A1,A5",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/BIBM58861.2023.10385268,HealthBridge: A Decentralized and Interoperable Healthcare App for Rare Disease Communities,2023,Conference paper,English,A3,included,rule
+10.1109/BIBM58861.2023.10385970,A Blockchain-Based Architecture for Interoperable Healthcare Data Exchange,2023,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/BigData47090.2019.9006231,Privacy-Preserving Statistical Analysis of Health Data Using Paillier Homomorphic Encryption and Permissioned Blockchain,2019,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1109/Blockchain.2019.00015,Access control for electronic health records with hybrid blockchain-edge architecture,2019,Conference paper,English,A1,removed before screening,outside 2020-2026 (IC4)
+10.1109/CAIBDA65784.2025.11182646,Research on Access Control and Data Analysis for Data Sharing in Medical Network Systems,2025,Conference paper,English,A6,included,rule
+10.1109/CAIBDA70336.2026.11621141,A Patient-Centric and Privacy-Preserving Medical Data Sharing Framework with Policy-Hiding CP-ABE and Blockchain,2026,Conference paper,English,A6,included,rule
+10.1109/CAMAD.2019.8858469,Blockchain-based approach for e-health data access management with privacy protection,2019,Conference paper,English,A3,removed before screening,outside 2020-2026 (IC4)
+10.1109/CBASE71970.2026.11797280,Smart Contract-Driven Black-Box Tracing Mechanism for CP-ABE-Based Medical Data Sharing,2026,Conference paper,English,A3,included,rule
+10.1109/CCGE67142.2026.11581866,A Lightweight Blockchain Framework to Secure EHR,2026,Conference paper,English,A5,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/CCIC68129.2026.11485996,Blockchain-Based EHR with Privacy-Preserving AI Diagnosis,2026,Conference paper,English,A1,included,rule
+10.1109/CCIS63231.2024.10932030,Securing Electronic Health Records: A blockchain-Enhanced Attribute-Based Encryption Approach,2024,Conference paper,English,"A6,A7",included,rule
+10.1109/CCPQT64497.2024.00079,Blockchain and Quantum Cryptography-Based Hybrid Security for Healthcare 5.0 Systems,2024,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/CICT48419.2019.9066204,Secure and privacy focused electronic health record management system using permissioned blockchain,2019,Conference paper,English,A5,removed before screening,outside 2020-2026 (IC4)
+10.1109/CIEES66347.2025.11300147,Blockchain-Based Model for Monitoring Employees Vital Signs,2025,Conference paper,English,A2,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/CINE68769.2026.11502819,Adaptive Blockchain Framework for Secure and Scalable EHR Systems,2026,Conference paper,English,A1,included,rule
+10.1109/CLEI53233.2021.9640180,The impact of using CouchDB on Hyperledger Fabric performance for heterogeneous medical data storage,2021,Conference paper,Portuguese,A3,removed before screening,language: Portuguese (IC4)
+10.1109/COLCOM71387.2026.11703505,"Decentralized HCE (Electronic Clinical Record) Interoperability Through Hyperledger-Based Oracles: A Proposed Model for Healthcare Providers in Montería, Colombia",2026,Conference paper,English,A1,included,rule
+10.1109/COMPSAC61105.2024.00121,BlockPRLS: Blockchain-Based Patient Record Linkage System for Big Data Analytics,2024,Conference paper,English,B1,included,rule
+10.1109/COMPSAC61105.2024.00283,A Sharded Blockchain Architecture for Healthcare Data,2024,Conference paper,English,A1,included,rule
+10.1109/CSCI46756.2018.00152,Security and privacy of electronic health records sharing using hyperledger fabric,2018,Conference paper,English,"A1,A2,A3,A5",removed before screening,outside 2020-2026 (IC4)
+10.1109/CSCI51800.2020.00145,Blockchain-based Enterprise Architecture for Comprehensive Healthcare Information Exchange (HIE) Data Management,2020,Conference paper,English,A1,included,rule
+10.1109/CSCS59211.2023.00102,Using blockchain to improve data management in the vINCI Platform,2023,Conference paper,English,A3,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/CSITSS54238.2021.9683481,A patient-centric doctor referral model based on hyperledger chaincode,2021,Conference paper,English,A2,included,rule
+10.1109/CSNT57126.2023.10134632,Blockchain-based NFT for Healthcare System,2023,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/CSNT57126.2023.10134692,Hyperledger Fabric Enabled Vaccine Intelligent Network to Implement Immunization Program,2023,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/Cybermatics_2018.2018.00258,MediChainTM: A Secure Decentralized Medical Data Asset Management System,2018,Conference paper,English,"A3,A4",removed before screening,outside 2020-2026 (IC4)
+10.1109/DSD.2018.00008,Identity and access management with blockchain in electronic healthcare records,2018,Conference paper,English,A1,removed before screening,outside 2020-2026 (IC4)
+10.1109/EDCC-C66476.2025.00052,A Decentralized Architecture for Electronic Health Records to Enhanced Security and Privacy,2025,Conference paper,English,"A1,A3,B2",included,rule
+10.1109/EITCE70137.2026.11634310,Blockchain-Empowered Dynamic Trust Management: A Risk-Adaptive Access Control Framework for Medical Data,2026,Conference paper,English,A3,included,rule
+10.1109/EmergIN67762.2025.11450889,A Patient-Centric Approach to Electronic Healthcare Data Management Leveraging Hyperledger Fabric,2025,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ETCM53643.2021.9590679,Digital Identity Proposal for Unified Medical Record using Blockchain technology,2021,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/FMLDS63805.2024.00049,A Comparative Study on Permissioned Based Blockchain Implementation on Healthcare Data: From Security and Privacy Perspective,2024,Conference paper,English,A3,excluded at screening,review/survey (IC1)
+10.1109/GCIoT47977.2019.9058412,Blockchain Tree for eHealth,2019,Conference paper,English,B2,removed before screening,outside 2020-2026 (IC4)
+10.1109/GECOST52368.2021.9538734,Decentralization using Blockchain Health Records Management,2021,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/GIEST66547.2025.11387165,Blockchain-Enabled Electronic Health Records for Secure Data Sharing,2025,Conference paper,English,A1,included,rule
+10.1109/GINOTECH63460.2025.11076688,Secure and Transparent Medical Data Sharing with Hyperledger Fabric and Cloud-Based Decentralized Framework,2025,Conference paper,English,"A1,A3",included,rule
+10.1109/GlobConET56651.2023.10150086,A Framework to Secure Electronic Health Records using Privacy-Enabled Hyperledger Fabric,2023,Conference paper,English,"A1,A2,A3",included,rule
+10.1109/GLOBECOM38437.2019.9013220,Patients-controlled secure and privacy-preserving EHRs sharing scheme based on consortium blockchain,2019,Conference paper,English,A7,removed before screening,outside 2020-2026 (IC4)
+10.1109/GLOBECOM42002.2020.9348251,A Privacy-Preserving Medical Data Sharing Scheme Based on Consortium Blockchain,2020,Conference paper,English,A6,included,rule
+10.1109/i-PACT52855.2021.9696931,Decentralized Secure Personal Health Record Monitoring System using Blockchain,2021,Conference paper,English,"A1,A4",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/I-SMAC65734.2025.11597841,Blockchain-Enabled IoT Framework for Enhancing Healthcare Data Security and Privacy,2025,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/IACIS65746.2025.11211455,Decentralized and Immutable Record-Keeping for Data Privacy-Preserving in Healthcare Using Homomorphic Encryption in Blockchain,2025,Conference paper,English,"A1,A5",included,rule
+10.1109/IATMSI68868.2026.11465479,Blockchain Enabled Secure Data Sharing for Distributed Healthcare Systems,2026,Conference paper,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/IC2E365635.2025.11167029,DCB-HIoT: A Dual-Channel Blockchain Framework for Secure EHR Management in H-IoT-Based Healthcare Systems,2025,Conference paper,English,"A1,A2",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/IC2NC67409.2025.11376420,Edge-Intelligent Block Chain Framework for Federated Privacy-Preserving Medical Diagnostics,2025,Conference paper,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/IC3I59117.2023.10397797,Enhancing the Security of E-Healthcare Transactions Using Hyperledger Fabric Modular Blockchain Framework,2023,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICA-ACCA56767.2022.10005960,Scalable Management Architecture for Electronic Health Records Based on Blockchain,2022,Conference paper,English,A1,included,rule
+10.1109/ICAAIC53929.2022.9793191,"Prevention of Man in the Middle Attacks on Electronic Health Records over Internet, using Block Chain",2022,Conference paper,English,A1,included,rule
+10.1109/ICAAIC64647.2025.11331246,Hybrid Blockchain Technology to Improve Transparency of Information in Telemedicine,2025,Conference paper,English,A3,included,rule
+10.1109/ICACCCN51052.2020.9362871,Securing Telecare Medical Information System with Blockchain Technology,2020,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICACTE71042.2026.11809393,Integrated Blockchain Workflow for Data-Use Governance in Federated Healthcare Analytics,2026,Conference paper,English,A4,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICADEIS65852.2025.10933054,A Systematic Literature Review on Document Verification with Blockchain,2025,Conference paper,English,A2,excluded at screening,review/survey (IC1)
+10.1109/ICAIII69475.2026.11521712,Bridging the Gaps in Blockchain-Based Access Control for Electronic Health Records,2026,Conference paper,English,A1,excluded at screening,review/survey (IC1)
+10.1109/ICAISC64594.2025.10959563,Blockchain Technology Implementation in Telemedicine - A Case Study on Sehhaty Platform in Saudi Arabia,2025,Conference paper,English,"A1,A2",included,rule
+10.1109/ICAISS68683.2026.11526279,Secure EHR System using Edge and Blockchain,2026,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICAIT61638.2024.10690597,A Novel Approach to Enhance Data Integrity in Blockchain using Cryptographic Hashing,2024,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICAST55766.2022.10039479,A Review of Similarity Matching Over Encrypted Data,2022,Conference paper,English,B1,excluded at screening,review/survey (IC1)
+10.1109/ICBAIE63306.2024.11116831,Research on Data Sharing Security of Medical Consortium Based on Blockchain,2024,Conference paper,English,A6,included,rule
+10.1109/ICBC48266.2020.9169395,Attribute-based Multi-Signature and Encryption for EHR Management: A Blockchain-based Solution,2020,Conference paper,English,A1,included,rule
+10.1109/ICBC56567.2023.10174916,HealthChain: A Blockchain-aided Federated Healthcare Management System,2023,Conference paper,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/ICBC67748.2026.11575533,DualCare: A Blockchain Framework for Secure Medical Data Sharing with Dual Consent,2026,Conference paper,English,"A2,A3,A6",included,rule
+10.1109/ICBDML60909.2024.10577388,A Systematic Review using Blockchain Technology for IOT-Based Health Care Security,2024,Conference paper,English,A1,excluded at screening,review/survey (IC1)
+10.1109/ICBDS61829.2024.10837436,Empowering Healthcare: Hyperledger Blockchain for Unified Electronic Health Records and Organ Donation Integrity,2024,Conference paper,English,A1,included,rule
+10.1109/ICC42927.2021.9500966,BMDS: A Blockchain-based Medical Data Sharing Scheme with Attribute-Based Searchable Encryption,2021,Conference paper,English,A6,included,rule
+10.1109/ICC52391.2025.11160737,Blockchain-Driven Non-Repudiation and Secure Framework for Healthcare Data Management,2025,Conference paper,English,"A1,A2",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICCAI65301.2025.11279303,Hybrid Blockchain Model for Healthcare Collaboration to Improve Transparency of Patient Medical Records,2025,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICCCI56745.2023.10128294,Electronic Health Records & Data Management using Hyperledger fabric in Blockchain,2023,Conference paper,English,"A1,A2,A5",included,rule
+10.1109/ICCCNT56998.2023.10306589,Blockchain in Healthcare System Using Hyperledger Fabric- a Comprehensive Review,2023,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICCCNT56998.2023.10307004,Blockchain-based Patient-Centric Healthcare Architecture: A Secure and Efficient Approach for Medical Data Sharing,2023,Conference paper,English,"A4,A5",included,rule
+10.1109/ICCCNT61001.2024.10725386,Federated Blockchain Based Highly-Available Healthcare System to Protect the Privacy and Security of Users,2024,Conference paper,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/ICCIT60459.2023.10441320,A Secure and Optimized Healthcare Data Governance Framework Leveraging Hyperledger Fabric Blockchain,2023,Conference paper,English,"A2,A4",included,rule
+10.1109/ICCMC56507.2023.10083620,A Hyperledger Fabric-based System Framework for Healthcare Data Management,2023,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICCMC69250.2026.11624825,An Efficient Blockchain-based Framework for Secure Electronic Health Record Sharing,2026,Conference paper,English,"A1,A5",included,rule
+10.1109/ICCPCT70290.2026.11654826,A Decentralized Blockchain Framework for Secure and Privacy-Preserving Healthcare Data Management,2026,Conference paper,English,A5,included,rule
+10.1109/ICCSAI64074.2025.11064499,Deep Diving into Blockchain Frameworks and their Issues,2025,Conference paper,English,"A1,A4",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICCTA70480.2026.11706607,Adaptive Hyperledger Besu Blockchain Applications in Healthcare,2026,Conference paper,English,A1,included,rule
+10.1109/ICCUBEA54992.2022.10010988,Electronic Health Record Management using Hyperledger Fabric,2022,Conference paper,English,"A1,A2",included,rule
+10.1109/ICCVBIC71195.2026.11688905,Blockchain-Enabled Digital Twin Framework for Secure Cardiac Healthcare Data Sharing,2026,Conference paper,English,A3,included,rule
+10.1109/ICDCECE68961.2026.11645842,Federated Machine Learning Framework for Secure Blockchain-based Healthcare Data Sharing in Multi-Cloud Environments,2026,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICDH52753.2021.00054,Towards Blockchain-Based Secure Data Management for Remote Patient Monitoring,2021,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICDH60066.2023.00053,Self-Sovereign Identity in Semi-Permissioned Blockchain Networks Leveraging Ethereum and Hyperledger Fabric,2023,Conference paper,English,B2,included,rule
+10.1109/ICEARS56392.2023.10085012,Design and Implementation of Electronic Health Records using Ethereum Blockchain,2023,Conference paper,English,"A4,A5",included,rule
+10.1109/ICECCME57830.2023.10252523,Electronic Health Records (EHR) Management in Hospitals using Blockchain Technology,2023,Conference paper,English,"A1,A2",included,rule
+10.1109/ICECT61618.2024.10581102,A Blockchain-Powered Paradigm for Cloud-Based Healthcare Information Sharing: Decentralized Patient Data Exchange,2024,Conference paper,English,A1,included,rule
+10.1109/ICERCS65898.2025.11581078,Blockchain-Enhanced Hybrid Cloud Healthcare Data Management Solution,2025,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICESC70182.2026.11687215,An Immutable Blockchain Framework for Secure Interoperability and Real-Time Data Sharing in Smart Healthcare Networks,2026,Conference paper,English,A5,included,rule
+10.1109/ICETEMS66917.2026.11469586,Blockchain Enabled Self-Sovereign Identity and Consent Framework for Secure Healthcare Data Access,2026,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/ICETSIS55481.2022.9888924,How can blockchain revolutionize the health sector during Health Pandemics (Covid-19) in Kingdom of Bahrain,2022,Conference paper,English,"A1,A2",included,rule
+10.1109/ICFTIC54370.2021.9647103,Research and Implementation of Electronic Medical Record System Based on Blockchain,2021,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICICACS57338.2023.10100218,Research on the Application of Cross-Regional Sharing of Blockchain-Based Electronic Health Records,2023,Conference paper,English,"A6,A7",included,rule
+10.1109/ICICAT57735.2023.10263717,A Post-Quantum Consortium Blockchain Based Secure EHR Framework,2023,Conference paper,English,A7,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICICAT68430.2025.11414729,An Inclusive Review on Utilization of Blockchain Technology for Enhancing Healthcare Management,2025,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICICNIS66685.2025.11315504,Q-ChainX: A Quantum-Infused Blockchain Paradigm for Next-Generation Ultra-Secure Data Infrastructures,2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICICT55121.2022.10064512,Role Based Access Control Framework for Healthcare Records Using Hyperledger Fabric,2022,Conference paper,English,"A1,A2,A4,A5",included,rule
+10.1109/ICIDCA66325.2025.11280305,Decentralized Healthcare Data Management: A Hybrid IPFS-Hyperledger Approach,2025,Conference paper,English,"A2,A3",included,rule
+10.1109/ICIETSD68684.2026.11584847,Blockchain Enabled EHR Sharing with Zero-Trust Access Controls and Differential Privacy Protection,2026,Conference paper,English,A1,included,rule
+10.1109/ICIMIA67127.2025.11200843,Lightweight Advanced Encryption Standard for Privacy-Preserving Blockchain Healthcare Systems,2025,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/ICIMIA67127.2025.11200952,Enhancing Network Lifetime in e-Healthcare Systems using a Proof-of-Authority Permissioned Blockchain Approach,2025,Conference paper,English,A5,included,rule
+10.1109/ICIMIA69818.2026.11744762,Blockchain-Enabled Federated Learning Framework for Secure Smart Healthcare Data Analytics,2026,Conference paper,English,A5,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICIPCA59209.2023.10257972,Research on Blockchain-Based Data Sharing and Access Control Model,2023,Conference paper,English,"A1,A3",included,rule
+10.1109/ICIPCA65645.2025.11138256,Research on Blockchain Data Sharing and Privacy Protection Scheme Based on Reputation Value Calculation,2025,Conference paper,English,A6,included,rule
+10.1109/ICISCoIS62701.2026.11447706,MedGuardChain: Blockchain-Based Intelligent Cyber Defense Framework for Secure Electronic Health Records,2026,Conference paper,English,"A1,A3",included,rule
+10.1109/ICIT59216.2023.10335863,A Secured Blockchain Framework for Healthcare Data Management System,2023,Conference paper,English,"A2,A3",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICITISEE57756.2022.10057649,Privacy Preserving Electronic Health Record with Consortium Blockchain,2022,Conference paper,English,A7,included,rule
+10.1109/ICL62932.2024.10788569,Securing Patients' Healthcare Records Using Blockchain-Based Smart Contracts,2024,Conference paper,English,A2,included,rule
+10.1109/ICMLANT50963.2020.9355970,Blockchain enabled secure healthcare Systems,2020,Conference paper,English,A3,included,rule
+10.1109/ICNSoC66817.2025.00047,Privacy-Preserving Healthcare Data Sharing,2025,Conference paper,English,A5,included,rule
+10.1109/ICOECA68095.2026.11485601,Prospects for using Blockchain Technology Consortium to Enhance Coordination in Telemedicine,2026,Conference paper,English,"A3,A6",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICoECIT68303.2026.11497372,Deep Learning-Based Brain Stroke Prediction: A Proposed X-LSTM Approach,2026,Conference paper,English,A6,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICoECIT68303.2026.11498061,Secure Interoperable and Patient-Centric Electronic Health Record System Using Hyperledger Fabric Blockchain,2026,Conference paper,English,A1,included,rule
+10.1109/ICOEI68323.2026.11541623,A Blockchain-based Framework for Secure and Privacy-Preserving Healthcare Data Interoperability,2026,Conference paper,English,A5,included,rule
+10.1109/ICOIICS67115.2025.11390301,MedVault: A Blockchain-Integrated Deep Learning Architecture for Secure Medical Data Management,2025,Conference paper,English,"A1,A3",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/ICOIN48656.2020.9016624,Privacy and Ledger Size Analysis for Healthcare Blockchain,2020,Conference paper,English,"A1,A7",included,rule
+10.1109/ICPS51508.2020.00007,Role of Byzantine Fault Tolerance (BFT) in Maintaining Patient Health Records Using Block Chain Technology,2020,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICRAIE56454.2022.10054337,A Blockchain Based Patient Consent Management Technique for Electronic Health Record Sharing,2022,Conference paper,English,"A1,A2",included,rule
+10.1109/ICRAIS59684.2023.10367127,A User-Centric Self-Sovereign Identity-Based Authentication Framework for Decentralized Data Management in Healthcare Settings,2023,Conference paper,English,A1,included,rule
+10.1109/ICRISET64803.2025.11252247,A Secured Signature Verification Scheme with Multiple Attribute based Electronic Health Record Maintenance Scheme using Blockchain Technology,2025,Conference paper,English,"A1,A3,A5",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICRITO56286.2022.9964648,Blockchain-based Electronic Health Record and Open Research Challenges,2022,Conference paper,English,"A1,A3",excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICRITO56286.2022.9964667,Role Of Blockchain in Securing Patient Data for Health Care Application,2022,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/ICRITO66076.2025.11241397,Demystifying Blockchain Technology in Healthcare Perspective and its Implementation,2025,Conference paper,English,"A1,A4,A5",excluded at screening,review/survey (IC1)
+10.1109/ICRITO66076.2025.11241436,Ezymedi - IoT Enabled Health Monitoring System for Chronic Patients,2025,Conference paper,English,A1,excluded at screening,"manual: out of scope (IoMT/FL/insurance/other, IC1)"
+10.1109/ICRTEECT67512.2025.11448670,Enhancing Healthcare Data Sharing and Security with Blockchain Technology,2025,Conference paper,English,A5,included,rule
+10.1109/ICSA-C50368.2020.00032,Scalable Architecture for sharing EHR using the Hyperledger Blockchain,2020,Conference paper,English,A1,included,rule
+10.1109/ICSADL61749.2024.00099,A Review of Secure IoT Based Smart Health Monitoring System using Blockchain Technique,2024,Conference paper,English,A2,excluded at screening,review/survey (IC1)
+10.1109/ICSCCC69031.2026.11600027,A Noval Decentralized Health Management Using Blockchain Technology,2026,Conference paper,English,A4,included,rule
+10.1109/ICSEC67360.2025.11298000,From Silos to Systems: A Blockchain Framework for Thailand's Health Data Integration,2025,Conference paper,English,A4,included,rule
+10.1109/ICSPIS60075.2023.10344122,An Analysis of Blockchain Frameworks for Electronic Health Records Using Hyperledger,2023,Conference paper,English,"A1,A3,A5",excluded at screening,review/survey (IC1)
+10.1109/ICSSAS68835.2026.11559389,A Robust Blockchain-Based Secure Healthcare Information Exchange,2026,Conference paper,English,A3,included,rule
+10.1109/ICSSIT53264.2022.9716403,Hyperledger Fabric based Medical Record Security,2022,Conference paper,English,"A1,A2",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/ICSSIT69151.2026.11656506,Secure and Privacy-Aware Healthcare Data Sharing Through Blockchain Integration,2026,Conference paper,English,A4,included,rule
+10.1109/ICTech58362.2023.00063,Medical Data Sharing Scheme Based on Blockchain-Based Attribute Proxy Re-Encryption,2023,Conference paper,English,A6,included,rule
+10.1109/IEMENTech51367.2020.9270106,Efficient and Scalable Electronic Health Record Management using Permissioned Blockchain Technology,2020,Conference paper,English,A5,included,rule
+10.1109/IGNITE69592.2026.11705840,Lung Cancer Multi Stage Detection Using Machine Learning With Blockchain Technology,2026,Conference paper,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/IITCEE57236.2023.10090970,Blockchain Solution to Electronic Healthcare Records,2023,Conference paper,English,"A1,A2,A4,A5",included,rule
+10.1109/IMITEC45504.2019.9015927,A Permissioned Blockchain Approach to the Authorization Process in Electronic Health Records,2019,Conference paper,English,"A1,A5",removed before screening,outside 2020-2026 (IC4)
+10.1109/IMPACT68503.2026.11468302,A Zero-Knowledge Proof and Differential Privacy-Enhanced Blockchain Framework for Secure Multi-Institutional Electronic Health Record Sharing,2026,Conference paper,English,A5,included,rule
+10.1109/INDICON63790.2024.10958250,Development of Electronic Health Records of Patients Using Permissioned Blockchain,2024,Conference paper,English,"A1,A4,A5,A7",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/IOTSMS48152.2019.8939226,Preserving Patient's Privacy using Proxy Re-encryption in Permissioned Blockchain,2019,Conference paper,English,A2,removed before screening,outside 2020-2026 (IC4)
+10.1109/IRASET68627.2026.11538860,Decentralized biometric verification of patients: A Blockchain-IPFS-Oracle hybrid architecture with evaluation performance and GDPR compliance,2026,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/ISAS66241.2025.11101859,Post-Quantum Security for Blockchain and Healthcare Data Management: A Review,2025,Conference paper,English,B2,excluded at screening,review/survey (IC1)
+10.1109/ISCTURKEY53027.2021.9654325,Blockchain-Based Solutions for Effective and Secure Management of Electronic Health Records,2021,Conference paper,English,"A1,A3",included,rule
+10.1109/ISED67359.2025.11404821,The Blockchain Deployment Deficit in AI-Enabled Healthcare Frameworks,2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/ISMSIT67332.2025.11267864,"HBC-Med: A Hybrid Blockchain Model for Medical Data Management. Balancing Privacy, Interoperability and Decentralization",2025,Conference paper,English,"A1,A3",included,rule
+10.1109/ITC-CSCC58803.2023.10212878,A Proposal of Medical Information Management System Based on Consortium Blockchain,2023,Conference paper,English,A6,included,rule
+10.1109/ITME.2018.00186,I-Blockchain: A Blockchain-Empowered Individual-Centric Framework for Privacy-Preserved Use of Personal Health Data,2018,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1109/ITT48889.2019.9075088,M-Blocks (Medical Blocks): A blockchain based approach for patient record management using IBM Hyperledger,2019,Conference paper,English,A1,removed before screening,outside 2020-2026 (IC4)
+10.1109/ITT48889.2019.9075103,Permissioned Blockchain Design for Integrated Healthcare Data Management,2019,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1109/IWBIS50925.2020.9255571,Design of blockchain-based electronic health records for indonesian context: Narrative review,2020,Conference paper,English,A5,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/IWCMC65282.2025.11059507,An End-to-End Secure Blockchain-Based Architecture for Data Sharing in E-Health,2025,Conference paper,English,"A1,A3",included,rule
+10.1109/JCC72984.2026.00038,Commit-HABE: A Commitment-Based Auditable Attribute-Based Encryption for Blockchain-Based Medical Data Sharing Systems,2026,Conference paper,English,"A6,A7",included,rule
+10.1109/JIOT.2021.3052604,Blockchain and SGX-Enabled Edge-Computing-Empowered Secure IoMT Data Analysis,2021,Article,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/JIOT.2021.3132780,Security-Aware and Privacy-Preserving Personal Health Record Sharing Using Consortium Blockchain,2022,Article,English,A7,included,rule
+10.1109/JIOT.2023.3295847,HierChain: A Hierarchical-Blockchain-Based Data Management System for Smart Healthcare,2024,Article,English,A3,included,rule
+10.1109/JIOT.2025.3574471,A Novel and Secure Machine Learning-Based Hyperledger Blockchain for IoT Healthcare,2025,Article,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/JIOT.2025.3576242,BECAAC: A Blockchain and Edge Computing-Assisted Access Control Scheme for Medical Data Sharing,2025,Article,English,"A3,A6,B2",included,rule
+10.1109/JIOT.2026.3732493,Post-Quantum Medical Data Sharing in IHS via Consortium Blockchain and Multisignature,2026,Article,English,A6,included,rule
+10.1109/JIOT.2026.3742582,A Hyperledger Fabric-Based Security Architecture for IoMT Data Protection in Healthcare 5.0,2026,Article,English,"A3,B2",included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/KST67832.2026.11431915,Patient Identity Protection and Duplicate Record Prevention in Electronic Health Record (EHR) Systems,2026,Conference paper,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/MIOT.2026.3739060,A Privacy-Preserving Medical Consortium Blockchain Scheme for Secure Data Sharing in IoT-Enabled Connected Healthcare Systems,2026,Article,English,"A6,B2",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/MITP.2021.3072535,Alleviating Challenges Related to FDA-Approved Medical Wearables Using Blockchain Technology,2021,Article,English,A4,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/MPCON69668.2026.11508248,Differential Privacy for Medical Data Analysis,2026,Conference paper,English,"A6,A7",excluded at screening,manual: out of scope (IC1)
+10.1109/MPCON69668.2026.11508408,Consortium Blockchain-Enabled Secure Electronic Healthcare Record,2026,Conference paper,English,A7,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/NaNA51271.2020.00040,A Blockchain based model for Curbing Doctors Shopping and Ensuring Provenance Management,2020,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1109/NE-IECCE69680.2026.11666434,A Consumer-Centric Blockchain Framework for Smart and Sustainable EV Charging and Energy Trading Infrastructure,2026,Conference paper,English,A1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/NETCRYPT65877.2025.11102758,Electronic Healthcare Data Sharing Application Based on Hyperledger Consortium Blockchain Network,2025,Conference paper,English,"A2,A3,A6",included,rule
+10.1109/NICS48868.2019.9023797,Platform for integrating internet of things based smart healthcare system and blockchain network,2019,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1109/NICS54270.2021.9701546,Blockchain-Enabled Electronic Medical Record with Hyperledger Composer,2021,Conference paper,English,"A2,B2",included,rule
+10.1109/NQComp68334.2026.11497751,Distributed Ledger Technology in Healthcare: Advancing Governance Architectures and Performance Engineering in Decentralized Ecosystems,2026,Conference paper,English,A4,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/PDGC56933.2022.10053120,"A Blockchain Enabled Predictive, Analytical Model for Fraud Detection in Healthcare Data",2022,Conference paper,English,A1,excluded at screening,manual: out of scope (IC1)
+10.1109/PIMRC.2017.8292361,Integrating blockchain for data sharing and collaboration in mobile healthcare applications,2017,Conference paper,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.1109/QRS-C55045.2021.00098,Hierarchical Cloud-Based Consortium Blockchains for Healthcare Data Storage,2021,Conference paper,English,A7,included,rule
+10.1109/RAIT57693.2023.10126943,Blockchain-based Secure Storage and Management of Electronic Health Record using a Smart Card,2023,Conference paper,English,A5,included,rule
+10.1109/RTEICT46194.2019.9016812,Performance Analysis of BlockChain-based Medical Records Management System,2019,Conference paper,English,"A2,A3",removed before screening,outside 2020-2026 (IC4)
+10.1109/SATC65530.2025.11137324,"hChain 4.0: A Permissioned Blockchain Framework for Secure, Privacy-Preserving, and Scalable EHR Management",2025,Conference paper,English,"A4,A5,B2",included,rule
+10.1109/SCSE70081.2026.11499774,A Blockchain-Based Patient-Centric Access Control Framework for Electronic Health Record Management with Revocation Mechanism,2026,Conference paper,English,"A4,A5",included,rule
+10.1109/SCSE70081.2026.11499829,A Blockchain-Enabled Federated Learning Framework for Secure and Interoperable Electronic Health Records in Sri Lanka,2026,Conference paper,English,A7,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/SEB4SDG60871.2024.10629816,HINE-Block: Blockchain based Model for Secure Health Information Exchange,2024,Conference paper,English,A5,included,rule
+10.1109/SEC54971.2022.00073,Research on Medical Data Storage and Sharing Model Based on Blockchain,2022,Conference paper,English,B2,included,rule
+10.1109/SERA57763.2023.10197705,Cloud-based Digital Twins Storage in Emergency Healthcare,2023,Conference paper,English,A3,excluded at screening,manual: out of scope (IC1)
+10.1109/SERA57763.2023.10456759,Increase Patients' Survivability During Emergency Care Using Blockchain-Based Digital Twin Technology,2023,Conference paper,English,A5,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/SILCON63976.2024.10910771,Decentralized Identity Management Using Blockchain for Healthcare Systems,2024,Conference paper,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/SIN56466.2022.9970536,Intrusion Detection System for IoMT through Blockchain-based Federated Learning,2022,Conference paper,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/SITA60746.2023.10373693,Reliable secure Medical data sharing model based Private Blockchain structure,2023,Conference paper,English,"A2,A3",included,rule
+10.1109/SmartBlock4Health64843.2025.11189387,Enhanced Healthcare AI Assistance Through Blockchain-Integrated Data Access,2025,Conference paper,English,A6,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1109/SMARTBLOCK4HEALTH64843.2025.11433123,Multi-Stakeholder Contract Governance for Medical Data Access Using Distributed Ledgers,2025,Conference paper,English,A3,included,rule
+10.1109/TCE.2025.3544303,MUDRA: A Multi-dimensional Privacy Attainment Framework for Healthcare Blockchain Transactions,2025,Article,English,"A1,A2",included,rule
+10.1109/TEM.2020.2966832,An optimized consortium blockchain for medical information sharing,2021,Article,English,A6,included,rule
+10.1109/TETC.2026.3732192,Lattice-Based Certificateless Signcryption Scheme Using Blockchain for Smart Healthcare Systems,2026,Article,English,A2,included,rule
+10.1109/TII.2020.3037889,A Novel Patient-Centric Architectural Framework for Blockchain-Enabled Healthcare Applications,2021,Article,English,A1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/TNSE.2024.3381723,Blockchain-Based User Authentication and Data-Sharing Framework for Healthcare Industries,2024,Article,English,A6,included,rule
+10.1109/TNSM.2022.3186006,A Hybrid Blockchain-Edge Architecture for Electronic Health Record Management With Attribute-Based Cryptographic Mechanisms,2023,Article,English,A1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.1109/TQCEBT67648.2026.11681649,Blockchain-Integrated Healthcare Records Management Software,2026,Conference paper,English,A4,included,rule
+10.1109/UBMK52708.2021.9558911,A Review of Blockchain Based Solutions for Fight Against Pandemics,2021,Conference paper,English,B2,excluded at screening,review/survey (IC1)
+10.1109/UPCON66414.2025.11453895,IoT-Enabled Heart Disease Prediction Using CatBoost and Hyperledger Fabric,2025,Conference paper,English,"A1,A5",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1109/WETSEB66605.2025.00010,HealthChain: A Blockchain-Based Framework for Electronic Health Record Management System,2025,Conference paper,English,A5,included,rule
+10.1109/WiMob52687.2021.9606362,Secure and Privacy-aware Blockchain-based Remote Patient Monitoring System for Internet of Healthcare Things,2021,Conference paper,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1142/S0219467822400034,Data Ownership and Secure Medical Data Transmission using Optimal Multiple Key-Based Homomorphic Encryption with Hyperledger Blockchain,2023,Article,English,"A1,A3",included,rule
+10.1142/S0219519425400408,ENHANCING HEALTHCARE DATA-SHARING SECURITY WITH BLOCKCHAIN AND POST-QUANTUM CRYPTOGRAPHY,2025,Article,English,A6,included,rule
+10.1145/3377644.3377668,On components of a patient-centered healthcare system using smart contract,2020,Conference paper,English,A1,included,rule
+10.1145/3415088.3415118,A permissioned blockchain approach to electronic health record audit logs,2020,Conference paper,English,"A1,A5",included,manual (IC2 by design among institutions / record-linkage focus)
+10.1145/3446983.3446985,Que Bian: An electronic medical record management system on blockchain,2020,Conference paper,English,A2,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1145/3456529.3456555,Electronic Medical Record Sharing System Based on Hyperledger Fabric and InterPlanetary File System,2021,Conference paper,English,"A2,A3",included,rule
+10.1145/3460537.3460555,A Differential-Privacy-Based Blockchain Architecture to Secure and Store Electronic Health Records,2021,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1145/3477314.3506993,Trac2Chain: Trackability and Traceability of Graph Data in Blockchain with Linkage Privacy,2022,Conference paper,English,B1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1145/3484824.3484914,Implementation of Blockchain Enabled Healthcare System using Hyperledger Fabric,2021,Conference paper,English,"A1,A3,A5",included,rule
+10.1145/3488933.3489014,Research on EHR Storage and Sharing Scheme Based on Consortium Blockchain,2021,Conference paper,English,A6,included,rule
+10.1145/3510487.3510504,Sharing Health Records in Senegal Using Blockchain,2021,Conference paper,English,A7,included,rule
+10.1145/3512676.3512681,A Chaincode-based Framework for Securing Patient Health Information in Hospital Environment,2022,Conference paper,English,A1,included,rule
+10.1145/3514221.3526046,LedgerView: Access-Control Views on Hyperledger Fabric,2022,Conference paper,English,A1,included,rule
+10.1145/3559795.3559805,Design and Implementation of Electronic Medical Record System Based on Hyperledger Fabric,2022,Conference paper,English,A2,included,rule
+10.1145/3594739.3610674,Smart Contracts for Ethical Mobile Data Collection and Usage,2023,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1145/3608298.3608325,Using Decentralized Identifiers and InterPlanetary File System to Create a Recoverable Rare Disease Patient Identity Framework,2023,Conference paper,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.1145/3709020.3735357,Invited Paper: A Practical Framework for Encrypted Medical Prediction using Blockchain-Anchored Key Management System,2025,Conference paper,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1145/3743696,GenShare: A Blockchain-Based Genomic Data Sharing Platform,2026,Article,English,A1,included,rule
+10.1145/3792746.3792766,Application Limitations and Legal Adaptation Strategies of Blockchain Technology in Medical Data Notarization,2026,Conference paper,English,"A3,A6",excluded at screening,manual: out of scope (IC1)
+10.1145/3807407.3807477,Secure Consortium-Based Blockchain-IPFS Framework for Scalable Electronic Health Record Management,2026,Conference paper,English,B2,included,rule
+10.1149/10701.3233ecst,Healthcare Chain Network Framework for Monitoring and Verifying Pharmaceutical Supply Chain,2022,Conference paper,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1155/2021/3395537,Data Access Control Based on Blockchain in Medical Cyber Physical Systems,2021,Article,English,A3,included,rule
+10.1155/2021/4145512,SmartMedChain: A Blockchain-Based Privacy-Preserving Smart Healthcare Framework,2021,Retracted,English,A1,removed before screening,document type: Retracted (IC4)
+10.1155/2021/6676171,A Secure Storage and Sharing Scheme of Stroke Electronic Medical Records Based on Consortium Blockchain,2021,Article,English,"A6,B2",included,rule
+10.1155/2021/6685762,A Blockchain-Based Medical Data Sharing Mechanism with Attribute-Based Access Control and Privacy Protection,2021,Article,English,"A3,A6",included,rule
+10.1155/2022/2759787,A Secure and Privacy-Preserving Medical Data Sharing via Consortium Blockchain,2022,Article,English,A6,included,rule
+10.1155/2022/4941214,A Blockchain-Based Personal Health Record System for Emergency Situation,2022,Article,English,"A1,A5",included,rule
+10.1155/2024/6995202,An Efficient Secure Sharing of Electronic Health Records Using IoT-Based Hyperledger Blockchain,2024,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.11591/ijai.v15.i1.pp310-321,Secure and interoperable electronic health record exchange using blockchain and ECDHE-based access control,2026,Article,English,"A1,A3",included,rule
+10.11591/ijai.v15.i6.pp5995-6004,Blockchain-integrated ciphertext-policy attribute-based encryption for secure access control in cloud,2026,Article,English,A7,included,rule
+10.11591/ijece.v10i1.pp421-426,Healthcare information exchange using blockchain technology,2020,Article,English,"A1,A3",included,rule
+10.11591/ijeecs.v37.i1.pp498-506,Implementing zero-knowledge proof authentication on Hyperledger fabric to enhance patient privacy and access control,2025,Article,English,B2,included,rule
+10.1177/0020294020926636,Hybrid blockchain–based privacy-preserving electronic medical records sharing scheme across medical information control system,2020,Retracted,English,A2,removed before screening,document type: Retracted (IC4)
+10.1177/0976500X251336871,Design of Patient-centric Hyperledger-based Blockchain Framework for Indian Healthcare Services,2026,Article,English,"A1,A3",included,rule
+10.1186/s12911-024-02708-8,Permissioned blockchain network for proactive access control to electronic health records,2024,Article,English,"A1,A3,A4,A5",included,manual (IC2 by design among institutions / record-linkage focus)
+10.1186/s13638-022-02122-6,A blockchain-based secure storage scheme for medical information,2022,Article,English,A3,included,rule
+10.1186/s13677-022-00294-6,BVFLEMR: an integrated federated learning and blockchain technology for cloud-based medical records recommendation system,2022,Article,English,"A1,A2",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.11896/jsjkx.210500063,Design and Implementation of Cross-chain Trusted EMR Sharing System Based on Fabric; [基于 Fabric 的电子病历跨链可信共享系统设计与实现],2022,Article,Chinese,A2,removed before screening,language: Chinese (IC4)
+10.1201/9781003203957-11,IoT-Based Electronic Health Records (EHR) Management System Using Blockchain Technology,2022,Book chapter,English,"A1,A2,A5",removed before screening,document type: Book chapter (IC4)
+10.1201/9781003207573-7,Secure health features: Implementing hyperledger fabric in blockchain-driven healthcare management systems,2024,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003217435-12,Patient identity ailments and maintenance using blockchain and health informatics,2022,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003356189-1,Electronic Health Records Security and Privacy Enhancement Using Blockchain Technology,2023,Book chapter,English,"A1,A5",removed before screening,document type: Book chapter (IC4)
+10.1201/9781003393580-97,Performance evaluation and comparison of blockchain mechanisms in E-healthcare,2024,Conference paper,English,A3,included,rule
+10.1201/9781003393580-99,Developing secure framework using blockchain technology for E-healthcare,2024,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1201/9781003408246-10,Leveraging Blockchain in Sharing and Managing Health Record Credential,2023,Book chapter,English,"A1,A2,A3",removed before screening,document type: Book chapter (IC4)
+10.1201/9781003408246-5,Building Efficient Smart Contract for Healthcare 4.0,2023,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003433958-9,Applications of blockchain technology in healthcare,2024,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003459347-11,Healthcare Computational Intelligence and Blockchain: Real-Life Applications,2024,Book chapter,English,A2,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003546559-7,Improving Electronic Health Record Security with Blockchain: A Comprehensive Analysis of Current Innovations and Future Directions,2025,Book chapter,English,A5,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003596707-18,Blockchain-based Patient Document Storage and Access,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003635215-12,A Comparative Study on Blockchain Architectures for Secure and Transparent Healthcare Systems,2026,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003715405-3,Blockchain and Edge Computing for e-Health Data Integrity: A Distributed Security Framework,2026,Book chapter,English,A4,removed before screening,document type: Book chapter (IC4)
+10.1201/9781003715405-4,Health-Ledger: Integrating Hyperledger Fabric and IoT for Healthcare Data Management,2026,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.12485/j.issn.1674-1633.20250620,Design and Research of a Hospital Business System Based on the Integration of Blockchain and Cloud Database; [基于分层链—云架构与智能合约的医院数据保护与业务流程优化机制],2026,Article,Chinese,"A2,A3",removed before screening,language: Chinese (IC4)
+10.12701/yujm.2021.01368,Storing information of stroke rehabilitation patients using blockchain technology: a software study,2022,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.12720/jait.17.5.978-993,Towards Compliant and Private EHR Sharing: An Experimental Evaluation of ZKP-Blockchain Integration for Healthcare Data,2026,Article,English,A5,included,rule
+10.12785/ijcds/1601102,Enhancing Data Integrity in Higher Education:A Blockchain-Based Student Complaint System Using Hyperledger Fabric,2024,Article,English,A1,excluded at screening,manual: out of scope (IC1)
+10.12785/ijcds/1601117,Enhancing EHR Sharing Through Interconnected Blockchains Via Global Smart Contracts,2024,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.13052/jmm1550-4646.1944,Hyperledger Fabric-based Reliable Personal Health Information Sharing Model,2023,Article,English,A3,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1371/journal.pone.0243043,Healthchain: A novel framework on privacy preservation of electronic health records using blockchain technology,2020,Article,English,"A1,A2,A4",included,rule
+10.1371/journal.pone.0349767,A blockchain-based multi-authority hierarchical attribute encrypted data sharing scheme in the Internet of Medical Things,2026,Article,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.13868/j.cnki.jcr.000550,Secure and Efficient Fuzzy Search for EHR Sharing Based on Consortium Blockchain; [基于联盟链的安全和支持高效模糊查询的电子病历共享系统],2022,Article,Chinese,A7,removed before screening,language: Chinese (IC4)
+10.14132/j.cnki.1673-5439.2020.04.014,Blockchain based secure storage and sharing scheme for EHR data; [基于区块链的EHR数据安全存储共享方案],2020,Article,Chinese,A7,removed before screening,language: Chinese (IC4)
+10.14569/IJACSA.2022.01311103,Towards a Blockchain-based Medical Test Results Management System: A Case Study in Vietnam,2022,Article,English,A2,included,rule
+10.14569/IJACSA.2023.0141133,Securing Patient Medical Records with Blockchain Technology in Cloud-based Healthcare Systems,2023,Article,English,"A1,A2",included,rule
+10.14569/IJACSA.2024.0150820,Performance Analysis of a Hyperledger-Based Medical Record Data Management Using Amazon Web Services,2024,Article,English,"A1,A2,A3,A5",included,manual (IC2 by design among institutions / record-linkage focus)
+10.1504/ijeh.2021.117122,A smart-contract-based blockchain for a healthcare iot network,2021,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.1504/IJGUC.2024.136720,Performance evaluation using throughput and latency of a blockchain-enabled patient centric secure and privacy preserve EHR based on IPFS,2024,Article,English,"A1,A2",included,rule
+10.1504/IJMEI.2024.139883,Cloud-based electronic health record sharing and access controlling blockchain architecture using data de-identification method,2024,Article,English,A1,included,rule
+10.1504/IJSSE.2025.149712,An efficient data sharing scheme using multi-transaction mode consortium blockchain for smart healthcare,2025,Article,English,A7,included,rule
+10.1515/9783111661605-011,Electronic Health Records on Blockchain: A Secure and Patient-Centric Approach,2026,Book chapter,English,"A1,A5",removed before screening,document type: Book chapter (IC4)
+10.16383/j.aas.c200359,A Controllable Sharing Model for Electronic Health Records Based on Blockchain; [基于区块链的电子医疗病历可控共享模型],2021,Article,Chinese,A7,removed before screening,language: Chinese (IC4)
+10.17762/ijcnis.v14i1s.5641,A Review of Blockchain Technology Based Techniques to Preserve Privacy and to Secure for Electronic Health Records,2022,Article,English,A1,excluded at screening,review/survey (IC1)
+10.18196/jrc.v6i4.26643,"CA-HBCA: A Software Engineering Framework for Secure, Scalable, and Adaptive Healthcare Blockchain Systems",2025,Article,English,A3,included,rule
+10.18267/J.AIP.290,Blockchain-Based Framework for Enhancing Interoperability and Security in EHR Exchange Using Lightweight ECC Proxy Re-Encryption,2026,Article,English,A1,included,rule
+10.18280/ijsse.140314,Securing Medical Data Exchange: A Decentralized Approach Based on the e-IPGPChain Framework,2024,Article,English,A3,included,rule
+10.18280/ISI.260407,Permissioned Healthcare Blockchain System for Securing the EHRs with Privacy Preservation,2021,Article,English,A4,included,rule
+10.18280/isi.300121,The Future of E-Health: Blockchain Solutions with Hyperledger Fabric and IPFS,2025,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.18280/isi.301012,"Deterministic RSA on Hyperledger Fabric: Secure, High-Performance Electronic Health Records",2025,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.18280/jesa.590911,Constant-Time Risk-Aware Authorization for Blockchain-Secured Electronic Health Record Systems,2026,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.1900/JBPML.2025.61.01.001,Blockchain Technology for Secure Management of Patient Data in Pathology Labs,2025,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.20532/CIT.2021.1005412,BPDST: Blockchain-Based Privacy-Preserving Data Sharing on Thin Client for Electronic Medical Records,2022,Article,English,A6,included,rule
+10.2174/2666255816666230509142714,An Integrated Approach for Analysis of Electronic Health Records Using Blockchain and Deep Learning,2023,Review,English,"A1,A2",removed before screening,document type: Review (IC4)
+10.2174/9798898814779126010008,Electronic Health Records (EHR) and Clinical Decision Support System,2026,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.2196/13556,The healthchain blockchain for electronic health records: Development study,2021,Article,English,A7,included,rule
+10.2196/13598,ACTION-EHR: Patient-centric blockchain-based electronic health record data management for cancer care,2020,Article,English,"A1,A4,A5",included,rule
+10.2196/17508,Requirements of health data management systems for biomedical care and research: Scoping review,2020,Review,English,B2,removed before screening,document type: Review (IC4)
+10.2196/29108,Privacy Preservation in Patient Information Exchange Systems Based on Blockchain: System Design Study,2022,Article,English,"A2,A3",included,rule
+10.2196/35013,Blockchain-Based Architecture Design for Personal Health Record: Development and Usability Study,2022,Article,English,"A1,A4",included,rule
+10.2196/54263,Electronic Health Record–Oriented Knowledge Graph System for Collaborative Clinical Decision Support Using Multicenter Fragmented Medical Data: Design and Application Study,2024,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.2196/65626,Appropriately Matching Transport Care Units to Patients in Interhospital Transport Care: Implementation Study,2024,Article,English,"A1,A5",excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.2196/mhealth.7938,Tamper-resistant mobile health using blockchain technology,2017,Article,English,"A1,A2",removed before screening,outside 2020-2026 (IC4)
+10.22247/ijcna/2023/221885,An Enhanced Authorization Protocol in Blockchain for Personal Health Information Management System,2023,Article,English,"A2,A3",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.22266/IJIES2024.0831.58,Orchestration Framework Based on Revocable Dynamic Hash Table for Dynamic Access of Data in Multi-Cloud Environments,2024,Article,English,A7,included,rule
+10.22266/ijies2025.1130.32,Enhanced Secure Blockchain-edge-internet of Things System for Real-time Healthcare Monitoring,2025,Article,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.22266/ijies2026.1130.35,ZKP-PAC: Accountable and Attribute-private Access Control for EHRs with Batch-verifiable Zero-knowledge Proofs and Provably Secure Revocation on Hyperledger Fabric,2026,Article,English,A1,included,rule
+10.22399/ijcesen.535,"A Scalable, Secure, and Efficient Framework for Sharing Electronic Health Records Using Permissioned Blockchain Technology",2024,Article,English,A5,included,rule
+10.22712/susb.20260010,Privacy-preserving blockchain healthcare systems for healthy and sustainable smart buildings,2026,Article,English,A5,included,rule
+10.22967/HCIS.2024.14.016,Homomorphic Encryption with Blockchain for Securing Data in Healthcare Industry-Based IoT,2024,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.23919/ICACT56868.2023.10079423,Blockchain System for Trustless Healthcare Data Sharing with Hyperledger Fabric in Action,2023,Conference paper,English,A3,included,rule
+10.23919/ICOMBI48604.2020.9203442,Secure sharing of health data using hyperledger fabric based on blockchain technology,2020,Conference paper,English,"A1,A3,A4",included,rule
+10.23940/ijpe.26.11.p5.669680,"Quantum-Resistant, PUF-Anchored Three-Party Authentication and Key Agreement for Blockchain-Enabled IoMT",2026,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.24996/ijs.2025.66.12.37,A Distributed Blockchain Framework for Secure Healthcare Across Multiple  Channels; [إطار عمل موزع باستخدام تقنية البلوك تشين للأمان في الرعاية الصحية عبر قنوات متعدد ة],2025,Article,English,"A1,A2,A3",included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.26437/6hjmpb71,BHPEC: A PRIVACY-PRESERVING AND FORMALLY VERIFIED BLOCKCHAIN FRAMEWORK FOR SCALABLE HEALTHCARE DATA MANAGEMENT,2026,Article,English,A4,included,rule
+10.26437/v8qqq565,DIGITAL REGISTRY IN SECURING PATIENT HEALTH CARE DATA THROUGH BLOCKCHAIN ENCRYPTION,2026,Article,English,"A4,A5",included,rule
+10.30953/bhty.v4.154,Leveraging the Hyperledger Fabric for Enhancing the Efficacy of Clinical Decision Support Systems,2021,Article,English,A1,excluded at screening,manual: out of scope (IC1)
+10.30953/bhty.v5.200,Improving Transitions of Care: Designing a Blockchain Application for Patient Identity Management,2022,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.30953/bhty.v6.287,"Blockchain Technology Predictions 2024: Transformations in Healthcare, Patient Identity, and Public Health",2023,Editorial,English,B2,removed before screening,document type: Editorial (IC4)
+10.30953/bhty.v8.421,Optimizing Proof-of-Work for Secure Health Data Blockchain Using Compute Unified Device Architecture,2025,Article,English,"A1,A4",excluded at screening,manual: out of scope (IC1)
+10.30953/bhty.v8.471,BlockchainTechnology to Enhance Clinical Data Management in Healthcare:A Systematic Literature Review,2026,Article,English,A1,excluded at screening,review/survey (IC1)
+10.30953/bhty.v9.455,Blockchain-Enabled Electronic Health Record Model for Managing Patients’Vital Data and Medical Reports,2026,Article,English,"A1,A3",excluded at screening,manual: out of scope (IC1)
+10.30953/bhty.v9.507,A DeSci-Driven Blockchain Framework for AI-Augmented Healthcare Research,2026,Article,English,A5,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.31449/INF.V45I4.3503,A Blockchain and NLP Based Electronic Health Record System: Indian Subcontinent Context,2021,Article,English,"A1,A2",included,rule
+10.3233/ATDE260421,Research on Anti-Tampering Mechanism of Digital Calibration Certificate Based on Hash Chain and Blockchain for Geometric Parameter Calibration,2026,Conference paper,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3233/FAIA200866,Permissioned blockchains: Towards privacy management and data regulation compliance,2020,Conference paper,English,A4,included,rule
+10.32604/cmc.2021.015354,Hyperledger fabric blockchain: Secure and efficient solution for electronic health records,2021,Article,English,A1,included,rule
+10.32604/cmc.2023.028843,Privacy Data Management Mechanism Based on Blockchain and Federated Learning,2023,Article,English,A6,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.32604/cmes.2023.026321,BC-PC-Share: Blockchain-Based Patient-Centric Data Sharing Scheme for PHRs in Cloud Computing,2023,Article,English,A7,included,rule
+10.32604/iasc.2022.023930,An Effective Blockchain Based Secure Searchable Encryption System,2022,Article,English,A1,included,rule
+10.32604/JCS.2019.05856,Secure model of medical data sharing for complex scenarios,2020,Article,English,A6,included,rule
+10.32985/IJECES.14.6.6,A Privacy-Preserving Framework Using Hyperledger Fabric for EHR Sharing Applications,2023,Article,English,"A1,A5",included,rule
+10.3389/fbloc.2023.1075083,Health Passport: A blockchain-based PHR-integrated self-sovereign identity system,2023,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.3389/fdgth.2024.1359858,"Blockchain integration in healthcare: a comprehensive investigation of use cases, performance issues, and mitigation strategies",2024,Review,English,A4,removed before screening,document type: Review (IC4)
+10.3389/fdgth.2025.1685628,Decentralized digital health ecosystems: a unified architecture for AI-enhanced medical record management,2025,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.3389/fdgth.2026.1807540,SENTINEL-Chain: a blockchain-integrated privacy-preserving framework for secure healthcare data publishing,2026,Article,English,B1,included,rule
+10.3389/fpubh.2022.1012202,Double chain system for online and offline medical data sharing via private and consortium blockchain: A system design study,2022,Article,English,A6,included,rule
+10.3389/fpubh.2023.1272787,The Hyperledger fabric as a Blockchain framework preserves the security of electronic health records,2023,Review,English,A1,removed before screening,document type: Review (IC4)
+10.3390/app10144958,A blockchain-based secure inter-hospital EMR sharing system,2020,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.3390/app13137697,Toward Patient-Centric Healthcare Systems: Key Requirements and Framework for Personal Health Records Based on Blockchain Technology,2023,Article,English,A1,included,rule
+10.3390/app14125005,Efficient and Secure EMR Storage and Sharing Scheme Based on Hyperledger Fabric and IPFS,2024,Article,English,"A2,A3,B2",included,rule
+10.3390/app142210744,PHR-NFT: Decentralized Blockchain Framework with Hyperledger and NFTs for Secure and Transparent Patient Health Records,2024,Article,English,"A1,A2",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/app152011143,BMIT: A Blockchain-Based Medical Insurance Transaction System,2025,Article,English,A6,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/app16094182,Contextual Zero-Knowledge Authentication with IPFS-Backed Hyperledger Fabric for Privacy-Preserving Blood Supply Chain Management,2026,Article,English,"A2,A3",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/app16178461,Blockchain for the eHealth Sector—A Survey and Implementation,2026,Article,English,A4,excluded at screening,review/survey (IC1)
+10.3390/asi8040092,A Privacy-Preserving Record Linkage Method Based on Secret Sharing and Blockchain,2025,Article,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.3390/bdcc7040165,"ZeroTrustBlock: Enhancing Security, Privacy, and Interoperability of Sensitive Data through ZeroTrust Permissioned Blockchain",2023,Article,English,"A2,A3,A4",included,rule
+10.3390/cryptography6030047,Connected Blockchain Federations for Sharing Electronic Health Records,2022,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.3390/electronics10233003,Hyperledger healthchain: Patient-centric ipfs-based storage of health records,2021,Article,English,A1,included,rule
+10.3390/electronics12041015,Secure Data Transmission of Electronic Health Records Using Blockchain Technology,2023,Article,English,A1,included,rule
+10.3390/electronics15091907,Efficient and Secure Medical Data Sharing: An Improved CP-ABE Scheme with Outsourced Decryption,2026,Article,English,A6,included,rule
+10.3390/electronics8050505,A novel medical blockchain model for drug supply chain integrity management in a smart hospital,2019,Article,English,A1,removed before screening,outside 2020-2026 (IC4)
+10.3390/fi13060143,Engravechain: A Blockchain-based tamper-proof distributed log system,2021,Article,English,A2,excluded at screening,manual: out of scope (IC1)
+10.3390/fi15030087,HealthBlock: A Framework for a Collaborative Sharing of Electronic Health Records Based on Blockchain,2023,Article,English,A1,included,rule
+10.3390/healthcare10101840,Incentive EMR Sharing System Based on Consortium Blockchain and IPFS,2022,Article,English,"A2,A3,A6",included,rule
+10.3390/info12080313,Design of an architecture contributing to the protection and privacy of the data associated with the electronic health record,2021,Article,English,A1,included,rule
+10.3390/info14010051,A Framework for User-Focused Electronic Health Record System Leveraging Hyperledger Fabric,2023,Article,English,"A1,A2",included,rule
+10.3390/info14080425,Enhancing Healthcare Management during COVID-19: A Patient-Centric Architectural Framework Enabled by Hyperledger Fabric Blockchain,2023,Article,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.3390/informatics11040098,Context-Aware Electronic Health Record—Internet of Things and Blockchain Approach,2024,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/math11030637,A Trustworthy Healthcare Management Framework Using Amalgamation of AI and Blockchain Network,2023,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.3390/math12071120,A Blockchain-Based Secure Sharing Scheme for Electrical Impedance Tomography Data,2024,Article,English,A6,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.3390/math12121854,A Parallel Multi-Party Privacy-Preserving Record Linkage Method Based on a Consortium Blockchain,2024,Article,English,B1,included,manual (IC2 by design among institutions / record-linkage focus)
+10.3390/math14091534,Blockchain-Enabled Federated Learning: A Dynamic-Grouping Privacy-Preserving Framework,2026,Article,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/network2020016,Towards Secure Searchable Electronic Health Records Using Consortium Blockchain,2022,Article,English,A7,included,rule
+10.3390/s20082195,Towards a remote monitoring of patient vital signs based on iot-based blockchain integrity management platforms in smart hospitals,2020,Article,English,A2,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/s20226587,A privacy-preserving healthcare framework using hyperledger fabric,2020,Article,English,"A1,A2,A5",included,rule
+10.3390/s22020528,Deep Learning Based Homomorphic Secure Search-Able Encryption for Keyword Search in Blockchain Healthcare System: A Novel Approach to Cryptography,2022,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/s22020572,An Industrial IoT-Based Blockchain-Enabled Secure Searchable Encryption Approach for Healthcare Systems Using Neural Network,2022,Article,English,A1,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/s22114032,Addressing the Challenges of Electronic Health Records Using Blockchain and IPFS,2022,Article,English,"A1,A7",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.3390/s22207716,Health-zkIDM: A Healthcare Identity System Based on Fabric Blockchain and Zero-Knowledge Proof,2022,Article,English,B2,included,rule
+10.3390/s26206658,IoT2Wallets: A Blockchain-Based Access Control and Consent-Auditing Architecture for Patient-Controlled Health IoT Data Integration,2026,Article,English,"A1,A4,A5",included,manual (IC2 by design among institutions / record-linkage focus)
+10.3390/su12229693,Blockchain and healthcare: Opportunities and prospects for the ehr,2020,Article,English,A5,excluded at screening,manual: out of scope (IC1)
+10.3390/systems11070346,Scalable Electronic Health Record Management System Using a Dual-Channel Blockchain Hyperledger Fabric †,2023,Article,English,"A1,A2,A3",included,manual (IC2 by design among institutions / record-linkage focus)
+10.3390/technologies13100446,EMR-Chain: Decentralized Electronic Medical Record Exchange System,2025,Article,English,A2,included,rule
+10.35940/ijeat.A9871.109119,Collaboration of blockchain and machine learning in healthcare industry,2019,Article,English,"A1,A2,A3",removed before screening,outside 2020-2026 (IC4)
+10.3837/tiis.2022.03.011,Secured Different Disciplinaries in Electronic Medical Record based on Watermarking and Consortium Blockchain Technology,2022,Article,English,A6,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.3837/tiis.2023.03.015,Collaborative Modeling of Medical Image Segmentation Based on Blockchain Network,2023,Article,English,A3,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.3969/j.issn.0255-8297.2020.01.010,A Patient-Controlled Security Access Mechanism for Electronic Health Records; [一种病人可控的电子病历安全访问方案],2020,Article,Chinese,"A1,A2,A3",removed before screening,language: Chinese (IC4)
+10.3969/j.issn.1001-0548.2019.06.013,Medical Blockchain of Privacy Data Sharing Model Based on Ring Signature; [基于环签名的医疗区块链隐私数据共享模型],2019,Article,Chinese,B2,removed before screening,outside 2020-2026 (IC4)
+10.4018/978-1-6684-6509-7.ch002,The secret sauce to blockchain technology: Exploring fundamentals,2023,Book chapter,English,A7,removed before screening,document type: Book chapter (IC4)
+10.4018/978-1-6684-7132-6.ch044,Cyber security and cyber resilience for the australian e-health records: A blockchain solution,2022,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.4018/978-1-7998-6975-7.ch004,Cyber security and cyber resilience for the Australian e-health records: A blockchain solution,2021,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-2600-0981-9.ch010,Blockchain for Healthcare Data Security,2026,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-3373-7189-4.ch008,Quantum-Secured Blockchain Ecosystems for Next-Generation Electronic Health Records,2026,Book chapter,English,A5,removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-3693-0659-8.ch005,Multi-layered blockchain-based security model for electronic health record systems,2023,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-3693-7457-3.ch012,Blockchain-secured electronic health records for the internet of medical things,2024,Book chapter,English,A1,removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-3693-7678-2.ch015,"E-Health Transforming Healthcare Delivery With AI, Blockchain, and Cloud",2024,Book chapter,English,"A1,A2",removed before screening,document type: Book chapter (IC4)
+10.4018/979-8-3693-8784-9.ch012,"Optimizing data privacy and scalability in health monitoring: Leveraging, encryption, blockchain, and cloud technologies",2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.4108/eai.24-7-2018.159338,Towards blockchain empowered trusted and accountable data sharing and collaboration in mobile healthcare applications,2018,Article,English,A4,removed before screening,outside 2020-2026 (IC4)
+10.4108/eetsis.3235,Blockchain-Based Secure and Efficient Scheme for Medical Data,2023,Article,English,A3,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+10.4258/hir.2020.26.1.3,"Application of blockchain to maintaining patient records in electronic health record for enhanced privacy, scalability, and availability",2020,Article,English,"A1,A7",included,rule
+10.4258/hir.2020.26.4.265,Patient consent management by a purpose-based consent model for electronic health record based on blockchain technology,2020,Article,English,"A1,A2",included,rule
+10.4324/9781003529910-1,Introduction to Blockchain Technology in Healthcare,2025,Book chapter,English,A5,removed before screening,document type: Book chapter (IC4)
+10.4324/9781003529910-6,Interoperability and Data Exchange in Blockchain Healthcare,2025,Book chapter,English,B2,removed before screening,document type: Book chapter (IC4)
+10.47974/JDMSC-2631,AI-based electronic health record architecture for secure patient data and its analytics,2026,Article,English,A1,included,rule
+10.52783/jes.650,Blockchain-Based Medical Record Sharing in Healthcare IoT: Building Trust and Transparency through Secure Provenance Tracking,2023,Article,English,"A2,A3",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.5281/zenodo.18259959,AN ADAPTIVE HASH DRIVEN ACCESS CONTROL MODEL FOR ENHANCED PATIENT DATA SECURITY IN HEALTHCARE,2026,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.5281/zenodo.20497255,ENHANCING SECURITY IN ELECTRONIC MEDICAL RECORDS USING GENETIC ALGORITHM-DRIVEN BLOCK CHAIN ENCRYPTION,2026,Article,English,A2,included,rule
+10.53759/7669/jmc202505165,Integrating Hybrid Encryption for Privacy in Blockchain Based Healthcare Contracts with Improved Convolutional Coded Merkle Trees,2025,Article,English,A4,included,rule
+10.54216/JCIM.150118,A Public Key Infrastructure Based on Blockchain for IoT-Based Healthcare Systems,2025,Article,English,B2,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.56042/IJPAP.V64I7.29889,Quantum-Resilient Blockchain Framework with ZKP-Based Access Control for Secure IoMT Healthcare Systems,2026,Article,English,A5,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.56979/1002/2026/1252,Cybersecurity Architecture for Medical Live Monitoring Systems Using HTTP Protocols and SHA-256 Encryption,2026,Article,English,A3,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.57159/jcmm.4.2.25197,Blockchain-Integrated Authentication Framework for Secure Cloud-Based Health Monitoring with Wearable Devices,2025,Article,English,A4,excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+10.59543/jidmis.v3.431,A Blockchain-Based Framework for Secure Electronic Health Records with Efficient Data Management and Role-Based Access Control,2026,Article,English,A5,included,rule
+10.63180/jcsra.thestap.2025.3.8,Secure Blockchain-Based Tracking Storage and Permission Verification of Electronic Health Records,2025,Article,English,B2,included,manual (IC2 by design among institutions / record-linkage focus)
+10.7717/PEERJ-CS.1626,Heart disease severity level identification system on Hyperledger consortium network,2023,Article,English,A1,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+10.7717/PEERJ-CS.2060,Aguhyper: a hyperledger-based electronic health record management framework,2024,Article,English,"A1,A5",included,rule
+10.7717/peerj-cs.2702,Blockchain and explainable-AI integrated system for Polycystic Ovary Syndrome (PCOS) detection,2025,Article,English,A3,excluded at screening,manual: out of scope (IC1)
+10.7717/peerj-cs.3166,SENSH: a blockchain-based searchable encrypted data sharing scheme in smart healthcare,2025,Article,English,A6,included,rule
+,"10th International Conference on New Trends in Model and Data Engineering, MEDI 2021 held with 4th International Workshop on Modeling, Verification and Testing of Dependable Critical Systems, DETECT 2021, Symposium on Intelligent and Autonomous Systems, SIAS 2021, 1st Workshop on Control Software: Methods, Models, and Languages, CSMML 2021, Workshop on Blockchain for Inter-Organizational Collaboration, BIOC 2021 and 1st International Health Data Workshop, HEDA 2021",2021,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"15th International Workshop on Data Privacy Management, DPM 2020 and 4th International Workshop on Cryptocurrencies and Blockchain Technology, CBT 2020 held in conjunction with 25th European Symposium on Research in Computer Security, ESORICS 2020",2020,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"19th IFIP WG 6.1 International Conference on Distributed Applications and Interoperable Systems, DAIS 2019 held as part of the 14th International Federated Conference on Distributed Computing Techniques, DisCoTec 2019",2019,Conference review,English,A3,removed before screening,outside 2020-2026 (IC4)
+,"1st International Workshop on Hybrid Artificial Intelligence and Enterprise Modelling for Intelligent Information Systems, HybridAIMS, 1st Workshop on Knowledge Graphs for Semantics-Driven Systems Engineering, KG4SDSE, Blockchain and Decentralized Governance Design for Information Systems, BC4IS and DGD, associated with the 35th International Conference on Advanced Information Systems Engineering, CAiSE 2023",2023,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"2022 4th Blockchain and Internet of Things Conference, BIOTC 2022",2022,Conference review,English,A2,removed before screening,document type: Conference review (IC4)
+,"2022 6th International Conference on Computing, Communication, Control and Automation, ICCUBEA 2022",2022,Conference review,English,A1,removed before screening,document type: Conference review (IC4)
+,"2022 IEEE International Conference on Blockchain and Distributed Systems Security, ICBDS 2022",2022,Conference review,English,A1,removed before screening,document type: Conference review (IC4)
+,"2025 7th Blockchain and Internet of Things Conference, BIOTC 2025",2025,Conference review,English,A3,removed before screening,document type: Conference review (IC4)
+,"2026 IEEE International Conference on Emerging Computing and Intelligent Technologies, ICoECIT 2026",2026,Conference review,English,A1,removed before screening,document type: Conference review (IC4)
+,"20th International Workshop on Security, IWSEC 2025",2026,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"24th International Conference on Applied Cryptography and Network Security, ACNS 2026",2027,Conference review,English,B1,removed before screening,outside 2020-2026 (IC4)
+,"25th International Conference on Algorithms and Architectures for Parallel Processing, ICA3PP 2025",2026,Conference review,English,A4,removed before screening,document type: Conference review (IC4)
+,"2nd International Conference on Blockchain, ICBC 2019, held as part of the Services Conference Federation, SCF 2019",2019,Conference review,English,"A1,A7",removed before screening,outside 2020-2026 (IC4)
+,"2nd International Workshop on Cryptocurrencies and Blockchain Technology, CBT 2018 held in conjunction with the 23rd European Symposium on Research in Computer Security, ESORICS 2018",2018,Conference review,English,B1,removed before screening,outside 2020-2026 (IC4)
+,"A Blockchain-Enabled Framework for Integrating Electronic Health Records and Digital Payments in Healthcare: Design, Reliability, and Performance Evaluation",2026,Article,English,"A1,A2",excluded at screening,manual: out of scope (IC1)
+,A Decentralized Approach to Patient-Centric Health Data Interchange using Blockchain Technology,2025,Conference paper,English,"A1,A2",included,rule
+,A Decentralized Electronic Health Record System to Enhance Data Security and Accessibility in Healthcare using Ethereum Blockchain Technology,2025,Conference paper,English,A5,included,rule
+,A hybrid model for telemedicine data transmission based on blockchain and adaptive compression,2025,Conference paper,English,A3,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+,"An electronic prescription system powered by speech recognition, natural language processing and blockchain technology",2019,Article,English,A1,removed before screening,outside 2020-2026 (IC4)
+,A Preliminary Exploration of Energy Consumption in Blockchain Applications for Thai Healthcare Networks,2025,Article,English,A4,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+,A Review of Hyperledger Fabric in Enhancing Electronic Health Records System,2025,Conference paper,English,"A1,A5",excluded at screening,review/survey (IC1)
+,B4health-An architecture model for personal health records with hl7 FHIR and hyperledger fabric,2019,Conference paper,English,"A1,A2,A3,A4,A5",removed before screening,outside 2020-2026 (IC4)
+,BCT-HC: Application of healthcare technology using blockchain technology hyperledger fabric,2025,Book chapter,English,"A1,A3",removed before screening,document type: Book chapter (IC4)
+,Blockchain as an enabler for cybersecurity use case: Electronic health records in Switzerland,2020,Conference paper,English,A1,included,manual (EHR sharing/management framework; IC1/IC3 implicit in full text)
+,Blockchain-based Electronic Healthcare Information System Optimized for Developing Countries,2022,Article,English,"A2,A3",included,rule
+,Comparative Study of Permissioned Blockchain Platform for Interoperability and Access Control of Electronic Health Record,2024,Conference paper,English,A5,excluded at screening,"manual: out of scope (review, IoMT/IoT, AI, certificates, other)"
+,"Datenbanksysteme fur Business, Technologie und Web, BTW 2023",2023,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,Decentralized electronic health records (DEHR): A privacy-preserving consortium blockchain model for managing electronic health records,2020,Conference paper,English,A7,included,rule
+,Healthcare information exchange (HIE) using hyperledger fabric blockchain,2019,Article,English,A2,removed before screening,outside 2020-2026 (IC4)
+,"HEDA 2023 - Proceedings of the 3rd International Health Data Workshop, co-located with Software Technologies: Applications and Foundations, STAF 2023",2023,Conference review,English,A1,removed before screening,document type: Conference review (IC4)
+,IMPROVING SECURE ROUTING IN IOMT: ENHANCED BLOCKCHAIN CYBERSECURITY SCHEME USING HYPERLEDGER FABRIC,2024,Article,English,"A3,A4",excluded at screening,rule: title/abstract topic out of scope (IC1/review)
+,"International Conference on Cyber Security, Privacy and Networking, ICSPN 2021",2022,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"IoTBDS 2018 - Proceedings of the 3rd International Conference on Internet of Things, Big Data and Security",2018,Conference review,English,B1,removed before screening,outside 2020-2026 (IC4)
+,Lightweight and Scalable Blockchain-Based Integrity Verification for EHR Systems,2026,Article,English,"A1,A3,A5",included,rule
+,Maintaining Data Integrity in Electronic Health Records with Hyperledger Fabric,2023,Conference paper,English,"A1,A3",included,rule
+,On Securing Electronic Healthcare Records Using Hyperledger Fabric Across the Network Edge,2021,Book chapter,English,"A1,A4,A5",removed before screening,document type: Book chapter (IC4)
+,Patient Wellness: Ethereum Based Electronic Health Record Storage,2024,Book chapter,English,"A4,A5",removed before screening,document type: Book chapter (IC4)
+,"Proceedings - 2024 IEEE 48th Annual Computers, Software, and Applications Conference, COMPSAC 2024",2024,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"Proceedings of the 12th International Conference on Information Technology and its Applications, CITA 2023",2023,Conference review,English,A1,removed before screening,document type: Conference review (IC4)
+,"Satellite Workshops on AIBlock, AIHWS, AIoTS, CIMSS, Cloud S and P, SCI, SecMT, SiMLA 2022, held in conjunction with the 20th International Conference on Applied Cryptography and Network Security, ACNS 2022",2022,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,"Short papers, Doctoral Consortium and workshop papers which were presented at the 29th European Conference on New Trends in Databases and Information Systems, ADBIS 2025",2026,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
+,The electronic medical record exchange using a blockchain technology,2021,Article,English,A2,included,rule
+,"Workshops on ASOCA, AI-PA, FMCIoT, WESOACS 2022, held in Conjunction with the 20th International Conference on Service-Oriented Computing, ICSOC 2022",2023,Conference review,English,B1,removed before screening,document type: Conference review (IC4)
